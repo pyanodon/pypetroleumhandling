@@ -112,7 +112,7 @@ RECIPE("oil-sand-slurry"):replace_category("mixer", "hydroclassifier")
 RECIPE("bitumen"):replace_category("mixer", "flotation")
 RECIPE("chloroethanol"):replace_category("mixer", "wet-scrubber")
 RECIPE("ethylene-glycol"):replace_category("mixer", "scrubber")
-RECIPE("py-tank-10000"):replace_ingredient("iron-plate", "duralumin"):replace_ingredient("steel-plate", "lead-plate")
+RECIPE("py-tank-10"):replace_ingredient("iron-plate", "duralumin"):replace_ingredient("steel-plate", "lead-plate")
 if RECIPE["bitumen-to-scrude"] then RECIPE("bitumen-to-scrude"):replace_ingredient("chromium", "sncr-alloy"):add_ingredient {type = "fluid", name = "hydrogen", amount = 100} end
 if RECIPE["tar-to-scrude"] then RECIPE("tar-to-scrude"):replace_ingredient("chromium", "ticl4") end
 if RECIPE["extract-sulfur-scrude"] then RECIPE("extract-sulfur-scrude"):replace_ingredient("copper-plate", "nickel-plate") end
@@ -139,7 +139,7 @@ RECIPE("mining-lead"):replace_ingredient("coal-gas", "acetylene"):remove_ingredi
 RECIPE("mining-nickel"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
 RECIPE("mining-tin"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 150}:replace_ingredient("coal-gas", "steam")
 RECIPE("mining-titanium"):replace_ingredient("coal-gas", "acetylene"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 100}
-RECIPE("mining-zinc"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
+RECIPE("mining-zinc"):replace_ingredient("coal-gas", "aromatics"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
 
 --RECIPE('drilling-fluid-1'):add_ingredient({type = 'item', name = 'starch', amount = 4})
 RECIPE("drilling-fluid-2"):add_ingredient {type = "item", name = "starch", amount = 4}
