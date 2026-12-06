@@ -129,6 +129,7 @@ py.on_event(py.events.on_built(), function(event)
     local patch = drill.surface.find_entities_filtered {
         position = drill.position,
         limit = 1,
+        radius = 0.25,
         type = "resource"
     }[1]
     if not patch or not resource_patches[patch.name] then return end
@@ -172,6 +173,7 @@ script.on_event(defines.events.on_player_rotated_entity, function (event)
     if not derrick_types[building.name] then return end
     local child_entity = building.surface.find_entities_filtered {
         position = building.position,
+        radius = 0.25,
         name = derrick_types[building.name].base,
         limit = 1
     }[1]
@@ -249,6 +251,7 @@ script.on_event(defines.events.on_resource_depleted, function(event)
 
     local drill = resource.surface.find_entities_filtered {
         position = resource.position,
+        radius = 0.25,
         limit = 1,
         type = "mining-drill"
     }[1]--[[@as LuaEntity]]
