@@ -114,6 +114,7 @@ for i = 1, 4 do
         corpse = "boiler-remnants",
         impact_category = "metal-large",
         mode = "output-to-separate-pipe",
+        fast_replaceable_group = "oil-boiler",
         resistances = {
             {
                 type = "fire",
