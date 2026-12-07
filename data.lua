@@ -55,7 +55,7 @@ require "prototypes.buildings.sulfur-mine"
 require "prototypes.buildings.guar-gum-plantation"
 require "prototypes.buildings.fracking-rig"
 require "prototypes.buildings.retorter"
-require "prototypes.buildings.oil-boiler-mk01"
+require "prototypes.buildings.oil-boiler"
 --seeps and extractors
 require "prototypes.buildings.oil-derrick"
 require "prototypes.buildings.tar-extractor"
