@@ -6,6 +6,7 @@ Date: ????
     - Fixed hot air nerfing casting recipes instead of buffing them
     - Updated RU locale (thanks, Astorin!)
     - Fixed that bitumen seeps could find the wrong references if multiple seeps overlapped. Resolves https://github.com/pyanodon/pybugreports/issues/1628
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.4
 Date: 2026-10-29

@@ -118,7 +118,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 124,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -32)
+                        shift = util.by_pixel(-64, -32),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/coalbed-mk01/left-mask.png",
@@ -128,6 +129,7 @@ for i = 1, 4 do
                         frame_count = 124,
                         animation_speed = 0.5,
                         shift = util.by_pixel(-64, -32),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -137,7 +139,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 124,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(32, -32)
+                        shift = util.by_pixel(32, -32),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/coalbed-mk01/mid-mask.png",
@@ -147,6 +150,7 @@ for i = 1, 4 do
                         frame_count = 124,
                         animation_speed = 0.5,
                         shift = util.by_pixel(32, -32),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -156,7 +160,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 124,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(112, -32)
+                        shift = util.by_pixel(112, -32),
+                        allow_reducing_frames = true
                     }
                 }
             }

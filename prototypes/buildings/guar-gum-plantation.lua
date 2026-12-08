@@ -119,7 +119,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 100,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(-48, -6)
+                        shift = util.by_pixel(-48, -6),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/left-mask.png",
@@ -129,6 +130,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         shift = util.by_pixel(-48, -6),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -138,7 +140,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 100,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(64, -6)
+                        shift = util.by_pixel(64, -6),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/right-mask.png",
@@ -148,6 +151,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         shift = util.by_pixel(64, -6),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -158,7 +162,8 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(-48, 4)
+                        shift = util.by_pixel(-48, 4),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/sh-right.png",
@@ -168,7 +173,8 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(64, 4)
+                        shift = util.by_pixel(64, 4),
+                        allow_reducing_frames = true
                     }
                 }
             }

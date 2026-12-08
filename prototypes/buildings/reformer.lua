@@ -270,7 +270,8 @@ for i = 1, 4 do
                                 frame_count = 50,
                                 line_length = 25,
                                 animation_speed = 0.4,
-                                shift = util.by_pixel(-176, -176)
+                                shift = util.by_pixel(-176, -176),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i1-mask.png",
@@ -280,6 +281,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-176, -176),
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                             {
@@ -289,7 +291,8 @@ for i = 1, 4 do
                                 frame_count = 50,
                                 line_length = 25,
                                 animation_speed = 0.4,
-                                shift = util.by_pixel(-112, -176)
+                                shift = util.by_pixel(-112, -176),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i2-mask.png",
@@ -299,6 +302,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-112, -176),
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                             {
@@ -308,7 +312,8 @@ for i = 1, 4 do
                                 frame_count = 50,
                                 line_length = 25,
                                 animation_speed = 0.4,
-                                shift = util.by_pixel(-48, -176)
+                                shift = util.by_pixel(-48, -176),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i3-mask.png",
@@ -318,6 +323,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-48, -176),
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                             {
@@ -327,7 +333,8 @@ for i = 1, 4 do
                                 frame_count = 50,
                                 line_length = 25,
                                 animation_speed = 0.4,
-                                shift = util.by_pixel(16, -176)
+                                shift = util.by_pixel(16, -176),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i4-mask.png",
@@ -337,6 +344,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(16, -176),
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                             {
@@ -346,7 +354,8 @@ for i = 1, 4 do
                                 frame_count = 50,
                                 line_length = 25,
                                 animation_speed = 0.4,
-                                shift = util.by_pixel(80, -176)
+                                shift = util.by_pixel(80, -176),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i5-mask.png",
@@ -356,6 +365,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(80, -176),
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                         }

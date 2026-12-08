@@ -65,7 +65,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, 160)
+                    shift = util.by_pixel(0, 160),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/2.png",
@@ -74,7 +75,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, 64)
+                    shift = util.by_pixel(0, 64),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/3.png",
@@ -83,7 +85,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -32)
+                    shift = util.by_pixel(0, -32),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/4.png",
@@ -92,7 +95,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -128)
+                    shift = util.by_pixel(0, -128),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/5.png",
@@ -101,7 +105,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -224)
+                    shift = util.by_pixel(0, -224),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/6.png",
@@ -110,7 +115,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 80,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -288)
+                    shift = util.by_pixel(0, -288),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/sh1.png",
@@ -120,7 +126,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, 144)
+                    shift = util.by_pixel(16, 144),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/sh2.png",
@@ -130,7 +137,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, 48)
+                    shift = util.by_pixel(16, 48),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/sh3.png",
@@ -140,7 +148,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/sh4.png",
@@ -150,7 +159,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -112)
+                    shift = util.by_pixel(16, -112),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/fracking-rig/sh5.png",
@@ -160,7 +170,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -208)
+                    shift = util.by_pixel(16, -208),
+                    allow_reducing_frames = true
                 },
             }
         },

@@ -129,6 +129,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 192,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -145,6 +146,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 192,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 },
