@@ -70,7 +70,8 @@ ENTITY {
                     width = 81,
                     height = 150,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -87,7 +88,8 @@ ENTITY {
                     draw_as_glow = true,
                     height = 150,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -104,7 +106,8 @@ ENTITY {
                     draw_as_glow = true,
                     height = 150,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -121,7 +124,8 @@ ENTITY {
                     draw_as_glow = true,
                     height = 150,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -138,7 +142,8 @@ ENTITY {
                     width = 81,
                     height = 150,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -154,7 +159,8 @@ ENTITY {
                     width = 64,
                     height = 64,
                     --run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -170,7 +176,8 @@ ENTITY {
                     width = 64,
                     height = 64,
                     --run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -186,7 +193,8 @@ ENTITY {
                     width = 128,
                     height = 192,
                     --run_mode = "forward-then-backward",
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
         },

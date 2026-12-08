@@ -181,7 +181,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 96,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(-80, -20)
+                        shift = util.by_pixel(-80, -20),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-a-mask.png",
@@ -191,6 +192,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(-80, -20),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -200,7 +202,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 96,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(48, -20)
+                        shift = util.by_pixel(48, -20),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-b-mask.png",
@@ -210,6 +213,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(48, -20),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -219,7 +223,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 96,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(132, -20)
+                        shift = util.by_pixel(132, -20),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-c-mask.png",
@@ -229,6 +234,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(132, -20),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 },

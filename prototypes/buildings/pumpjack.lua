@@ -77,7 +77,8 @@ local graphic_set_per_tier = {
                     line_length = 10,
                     frame_count = 50,
                     shift = {-0.2, -0.3},
-                    animation_speed = 0.4
+                    animation_speed = 0.4,
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk01/small-pumpjack-sh.png",
@@ -87,7 +88,8 @@ local graphic_set_per_tier = {
                     frame_count = 50,
                     animation_speed = 0.4,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(11, 15)
+                    shift = util.by_pixel(11, 15),
+                    allow_reducing_frames = true
                 }
             }
         }
@@ -102,7 +104,8 @@ local graphic_set_per_tier = {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-51, -32)
+                    shift = util.by_pixel(-51, -32),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk02/right.png",
@@ -111,7 +114,8 @@ local graphic_set_per_tier = {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(77, -32)
+                    shift = util.by_pixel(77, -32),
+                    allow_reducing_frames = true
                 }
             }
         }
@@ -126,7 +130,8 @@ local graphic_set_per_tier = {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-96, -50)
+                    shift = util.by_pixel(-96, -50),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk03/a2.png",
@@ -135,7 +140,8 @@ local graphic_set_per_tier = {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, -50)
+                    shift = util.by_pixel(0, -50),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk03/a3.png",
@@ -144,7 +150,8 @@ local graphic_set_per_tier = {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(96, -50)
+                    shift = util.by_pixel(96, -50),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk03/a4.png",
@@ -153,7 +160,8 @@ local graphic_set_per_tier = {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(160, -50)
+                    shift = util.by_pixel(160, -50),
+                    allow_reducing_frames = true
                 }
             }
         }
@@ -168,7 +176,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-160, -23)
+                    shift = util.by_pixel(-160, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a2.png",
@@ -177,7 +186,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-128, -23)
+                    shift = util.by_pixel(-128, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a3.png",
@@ -186,7 +196,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-96, -23)
+                    shift = util.by_pixel(-96, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a4.png",
@@ -195,7 +206,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-64, -23)
+                    shift = util.by_pixel(-64, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a5.png",
@@ -204,7 +216,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-32, -23)
+                    shift = util.by_pixel(-32, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a6.png",
@@ -213,7 +226,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, -23)
+                    shift = util.by_pixel(0, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a7.png",
@@ -222,7 +236,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(32, -23)
+                    shift = util.by_pixel(32, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a8.png",
@@ -231,7 +246,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(64, -23)
+                    shift = util.by_pixel(64, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a9.png",
@@ -240,7 +256,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(96, -23)
+                    shift = util.by_pixel(96, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a10.png",
@@ -249,7 +266,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(128, -23)
+                    shift = util.by_pixel(128, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a11.png",
@@ -258,7 +276,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(160, -23)
+                    shift = util.by_pixel(160, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a12.png",
@@ -267,7 +286,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(192, -23)
+                    shift = util.by_pixel(192, -23),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/pumpjack-mk04/a13.png",
@@ -276,7 +296,8 @@ local graphic_set_per_tier = {
                     line_length = 50,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(216, -23)
+                    shift = util.by_pixel(216, -23),
+                    allow_reducing_frames = true
                 }
             }
         }

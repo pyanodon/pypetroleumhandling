@@ -135,7 +135,8 @@ local graphic_sets_per_tier = {
                     line_length = 10,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(5, -10)
+                    shift = util.by_pixel(5, -10),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk01/piston.png",
@@ -144,7 +145,8 @@ local graphic_sets_per_tier = {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -4)
+                    shift = util.by_pixel(0, -4),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk01/gush.png",
@@ -153,7 +155,8 @@ local graphic_sets_per_tier = {
                     width = 32,
                     height = 96,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -97)
+                    shift = util.by_pixel(0, -97),
+                    allow_reducing_frames = true
                 },
             },
         },
@@ -237,7 +240,7 @@ local graphic_sets_per_tier = {
                     height = 437,
                     frame_count = 1,
                     repeat_count = 80,
-                    shift = util.by_pixel(16, -43),
+                    shift = util.by_pixel(16, -43)
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk04/fluid.png",
@@ -246,7 +249,8 @@ local graphic_sets_per_tier = {
                     line_length = 9,
                     frame_count = 80,
                     animation_speed = 0.15,
-                    shift = util.by_pixel(-29, 29)
+                    shift = util.by_pixel(-29, 29),
+                    allow_reducing_frames = true
                 },
             },
         },

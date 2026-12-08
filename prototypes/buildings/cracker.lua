@@ -123,7 +123,8 @@ for i = 1, 4 do
                         line_length = 10,
                         width = 64,
                         height = 96,
-                        animation_speed = animation_table[i]
+                        animation_speed = animation_table[i],
+                        allow_reducing_frames = true
                     }
                 }
             },
@@ -136,7 +137,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 100,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(-48, -3)
+                        shift = util.by_pixel(-48, -3),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/cracker-mk01/left-mask.png",
@@ -146,6 +148,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.4,
                         shift = util.by_pixel(-48, -3),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -155,7 +158,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 100,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(80, -3)
+                        shift = util.by_pixel(80, -3),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/cracker-mk01/right-mask.png",
@@ -165,6 +169,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.4,
                         shift = util.by_pixel(80, -3),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 }
