@@ -23,8 +23,6 @@ RECIPE {
     ingredients = {
         {type = "item", name = "oil-boiler-mk01",               amount = 1},
         {type = "item", name = "pipe",                          amount = 15},
-        {type = "item", name = "mechanical-parts-02",           amount = 1},
-        {type = "item", name = "self-assembly-monolayer",       amount = 5},
         {type = "item", name = "engine-unit",                   amount = 10},
         {type = "item", name = "advanced-circuit",              amount = 5},
         {type = "item", name = "small-parts-02",                amount = 20},
@@ -45,16 +43,12 @@ RECIPE {
     ingredients = {
         {type = "item", name = "oil-boiler-mk02",               amount = 1},
         {type = "item", name = "niobium-pipe",                  amount = 15},
-        {type = "item", name = "mechanical-parts-03",           amount = 1},
-        {type = "item", name = "ns-material",                   amount = 5},
         {type = "item", name = "electric-engine-unit",          amount = 10},
         {type = "item", name = "processing-unit",               amount = 10},
         {type = "item", name = "small-parts-03",                amount = 20},
         {type = "item", name = "stainless-steel",               amount = 40},
         {type = "item", name = "super-steel",                   amount = 20},
-        {type = "item", name = "acrylic",                       amount = 15},
-        {type = "item", name = "concrete",                      amount = 100},
-        {type = "item", name = "graphene-roll",                 amount = 10}
+        {type = "item", name = "concrete",                      amount = 100}
 
     },
     results = {
@@ -69,18 +63,13 @@ RECIPE {
     enabled = false,
     ingredients = {
         {type = "item", name = "oil-boiler-mk03",                  amount = 1},
-        {type = "item", name = "ht-pipes",                         amount = 25},
-        {type = "item", name = "mechanical-parts-04",              amount = 2},
-        {type = "item", name = "nxzngd",                           amount = 10},
-        {type = "item", name = "sc-engine",                        amount = 5},
-        {type = "item", name = "intelligent-unit",                 amount = 5},
         {type = "item", name = "small-parts-03",                   amount = 30},
         {type = "item", name = "super-alloy",                      amount = 30},
-        {type = "item", name = "metastable-quasicrystal",          amount = 5},
         {type = "item", name = "science-coating",                  amount = 5},
         {type = "item", name = "wall-shield",                      amount = 10},
         {type = "item", name = "nbfe-alloy",                       amount = 20},
-        {type = "item", name = "low-density-structure",            amount = 35}
+        {type = "item", name = "low-density-structure",            amount = 35},
+        {type = "item", name = "boron-carbide",                    amount = 30},
     },
     results = {
         {type = "item", name = "oil-boiler-mk04", amount = 1}
