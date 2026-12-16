@@ -40,7 +40,8 @@ RECIPE("gas-refinery-mk04"):replace_ingredient("control-unit", "intelligent-unit
 --RECIPE("lab-instrument"):add_ingredient({type = "item", name = "plastic-bar", amount = 3})
 RECIPE("guar-gum-plantation-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 30}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 15}
 RECIPE("guar-gum-plantation-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 10}:add_ingredient {type = "item", name = "quantum-dots", amount = 10}
-
+RECIPE("oil-boiler-mk03"):add_ingredient {type = "item", name = "graphene-roll", amount = 10}
+RECIPE("oil-boiler-mk04"):add_ingredient {type = "item", name = "ht-pipes", amount = 25}:add_ingredient {type = "item", name = "intelligent-unit", amount = 5}
 
 RECIPE("cadaveric-arum-mk01"):add_ingredient {type = "item", name = "small-parts-02", amount = 15}
 RECIPE("electronics-factory-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 15}
