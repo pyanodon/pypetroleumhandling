@@ -1,9 +1,8 @@
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.6
-Date: 2026-12-6
+Date: ???
   Changes:
-    - Added entities for oil burners mk 2-4
-    - Added and updated locales for oil burners
+    - Added entities and recipes for oil burners mk 2-4
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.5
 Date: ????
