@@ -15,7 +15,7 @@
         "? pyrawores >= 3.1.0",
         "? pyhightech >= 3.1.0",
         "(?) rso-mod",
-        "~ pypetroleumhandlinggraphics >= 3.1.0",
+        "~ pypetroleumhandlinggraphics >= 3.1.2",
         "! wret-beacon-rebalance-mod",
         "! BigBags",
         "! ResearchFog",
