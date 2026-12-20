@@ -128,7 +128,7 @@ ENTITY {
         north = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk03.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -136,7 +136,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -159,7 +159,7 @@ ENTITY {
         east = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk03.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -167,7 +167,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -190,7 +190,7 @@ ENTITY {
         south = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk03.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -198,7 +198,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -221,7 +221,7 @@ ENTITY {
         west = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk03.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -229,7 +229,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk03/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
