@@ -2,7 +2,7 @@
 Version: 3.1.6
 Date: ???
   Changes:
-    - Added entities and recipes for oil burners mk 2-4
+    - Added entities and recipes for oil burners mk 2-4 (thanks, hiieatsoup!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.5
 Date: ????
