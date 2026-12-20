@@ -121,7 +121,8 @@ for i = 1, 4 do
                         line_length = 16,
                         width = 128,
                         height = 224,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -136,7 +137,8 @@ for i = 1, 4 do
                         line_length = 16,
                         width = 96,
                         height = 224,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
             },
@@ -149,7 +151,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
-                        shift = util.by_pixel(-48, -64)
+                        shift = util.by_pixel(-48, -64),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/upgrader-mk01/left-mk01-mask.png",
@@ -159,6 +162,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(-48, -64),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -168,7 +172,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
-                        shift = util.by_pixel(80, -64)
+                        shift = util.by_pixel(80, -64),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/upgrader-mk01/right-mk01-mask.png",
@@ -178,6 +183,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(80, -64),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }

@@ -124,7 +124,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(-112, -10)
+                        shift = util.by_pixel(-112, -10),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-a-mask.png",
@@ -134,6 +135,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(-112, -10),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -143,7 +145,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(16, -10)
+                        shift = util.by_pixel(16, -10),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-b-mask.png",
@@ -153,6 +156,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(16, -10),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -162,7 +166,8 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(128, -10)
+                        shift = util.by_pixel(128, -10),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-c-mask.png",
@@ -172,6 +177,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(128, -10),
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -182,7 +188,8 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(-112, -10)
+                        shift = util.by_pixel(-112, -10),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/sh-b.png",
@@ -192,7 +199,8 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(16, -10)
+                        shift = util.by_pixel(16, -10),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/sh-c.png",
@@ -202,7 +210,8 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(144, -10)
+                        shift = util.by_pixel(144, -10),
+                        allow_reducing_frames = true
                     }
                 }
             }

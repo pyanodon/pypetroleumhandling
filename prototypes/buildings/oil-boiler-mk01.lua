@@ -141,6 +141,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -172,6 +173,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -203,6 +205,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -234,6 +237,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",

@@ -124,7 +124,8 @@ for i = 1, 4 do
                         line_length = 8,
                         width = 224,
                         height = 224,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -140,6 +141,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 224,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 },
@@ -155,7 +157,8 @@ for i = 1, 4 do
                         line_length = 8,
                         width = 224,
                         height = 256,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -171,6 +174,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 256,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 }
