@@ -194,7 +194,8 @@ for i = 1, 4 do
                         line_length = 7,
                         frame_count = 30,
                         animation_speed = 1 / 5,
-                        shift = util.by_pixel(0, -48)
+                        shift = util.by_pixel(0, -48),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/gas-extractor/mask.png",
@@ -204,7 +205,8 @@ for i = 1, 4 do
                         frame_count = 30,
                         animation_speed = 1 / 5,
                         tint = py.tints[i],
-                        shift = util.by_pixel(0, -48)
+                        shift = util.by_pixel(0, -48),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/gas-extractor/ao.png",
@@ -213,7 +215,8 @@ for i = 1, 4 do
                         line_length = 7,
                         frame_count = 30,
                         animation_speed = 1 / 5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/gas-extractor/l.png",
@@ -223,7 +226,8 @@ for i = 1, 4 do
                         frame_count = 30,
                         animation_speed = 1 / 5,
                         draw_as_glow = true,
-                        shift = util.by_pixel(0, -48)
+                        shift = util.by_pixel(0, -48),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/gas-extractor/sh.png",
