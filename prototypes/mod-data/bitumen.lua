@@ -1,4 +1,3 @@
-
 -- TODO: bitumen mod-data
 
 if helpers.stage == "prototype" then
@@ -14,7 +13,7 @@ if helpers.stage == "prototype" then
             "oil-mk01",
             "oil-mk02",
             "oil-mk03",
-            "oil-mk04"
+            "oil-mk04",
         }
 
         for _, resource in ipairs(changed_seeps) do

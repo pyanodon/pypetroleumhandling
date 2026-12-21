@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "naphthalene-oil",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/naphthalene.png",
@@ -9,5 +9,5 @@ FLUID {
     base_color = {255, 253, 55},
     flow_color = {r = 0.0, g = 1, b = 1},
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

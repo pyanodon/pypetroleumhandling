@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-black",
     categories = {"reformer"},
@@ -16,10 +16,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/carbon-black.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthraquinone-from-anthracene",
     --categories = {"reformer"},
@@ -37,10 +37,10 @@ RECIPE {
     },
     main_product = "anthraquinone",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbolic-oil-creosote",
     --categories = {"reformer"},
@@ -66,7 +66,7 @@ RECIPE {
 }:add_unlock("creosote")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stone-brick-2",
     categories = {"hpf"},
@@ -84,7 +84,7 @@ RECIPE {
 
 --napathalene recipes
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naphthalene-oil-creosote",
     --categories = {"reformer"},
@@ -106,10 +106,10 @@ RECIPE {
     },
     main_product = "creosote",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("creosote")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-from-naphthalene",
     --categories = {"reformer"},
@@ -126,10 +126,10 @@ RECIPE {
     },
     main_product = "aromatics",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthraquinone-from-naphthalene",
     categories = {"reformer"},
@@ -144,10 +144,10 @@ RECIPE {
     },
     main_product = "anthraquinone",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("sulfur-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naphthalene-solvent",
     --categories = {"reformer"},
@@ -165,10 +165,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/organic-solvent.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("organic-solvent")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "light-oil-aromatics",
     --categories = {"reformer"},
@@ -184,5 +184,5 @@ RECIPE {
     },
     main_product = "aromatics",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tar-processing")

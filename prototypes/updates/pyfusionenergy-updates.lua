@@ -20,7 +20,7 @@ RECIPE("filtration-media"):remove_unlock("filtration-mk02"):add_unlock("filtrati
 RECIPE("xyhiphoe-hydrocyclone"):remove_unlock("xyhiphoe"):add_unlock("advanced-mining-facilities")
 
 RECIPE("grease"):remove_unlock("diamond-mining"):add_unlock("small-parts-mk03")
-RECIPE("methyl-acrylate"):add_ingredient {type = "fluid", name = "ethylene-chlorohydrin", amount = 50}
+RECIPE("methyl-acrylate"):add_ingredient{type = "fluid", name = "ethylene-chlorohydrin", amount = 50}
 
 --vanadium tweaks
 
@@ -45,51 +45,51 @@ RECIPE("vanabins"):replace_ingredient("sulfuric-acid", "acidgas")
 
 --RECIPE("soda-ash"):remove_unlock("advanced-mining-facilities"):add_unlock("vanadium-processing")
 
-RECIPE("vpulp3"):set_fields {results = {
+RECIPE("vpulp3"):set_fields{results = {
     {type = "fluid", name = "vpulp3",         amount = 50},
-    {type = "item",  name = "vanadium-oxide", amount = 2}
+    {type = "item",  name = "vanadium-oxide", amount = 2},
 }}
 
-RECIPE("vpulp5"):set_fields {results = {
-    {type = "fluid", name = "vpulp5", amount = 100}
-}
+RECIPE("vpulp5"):set_fields{results = {
+    {type = "fluid", name = "vpulp5", amount = 100},
+},
 }
 
 --BUILDINDS--
 
 --RECIPE("hydrocyclone-mk01"):remove_unlock("advanced-mining-facilities"):add_unlock("vanadium-processing")
 
-RECIPE("oil-sand-extractor-mk03"):add_ingredient {type = "item", name = "nenbit-matrix", amount = 10}:add_ingredient {type = "item", name = "agitator-mk01", amount = 1}
-RECIPE("oil-sand-extractor-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 10}:add_ingredient {type = "item", name = "wall-shield", amount = 2}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("heavy-oil-refinery-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 20}
-RECIPE("heavy-oil-refinery-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 30}:add_ingredient {type = "item", name = "wall-shield", amount = 5}:add_ingredient {type = "item", name = "science-coating", amount = 2}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("upgrader-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 15}
-RECIPE("upgrader-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 10}:add_ingredient {type = "item", name = "wall-shield", amount = 4}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 3}
-RECIPE("reformer-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 10} --:add_ingredient({type = "item", name = "sc-unit", amount = 1})
-RECIPE("reformer-mk04"):add_ingredient {type = "item", name = "wall-shield", amount = 2}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}:add_ingredient {type = "item", name = "boron-carbide", amount = 15}
-RECIPE("cracker-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 15}
-RECIPE("cracker-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 20}:add_ingredient {type = "item", name = "wall-shield", amount = 2}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}:add_ingredient {type = "item", name = "boron-carbide", amount = 20}
-RECIPE("tholin-atm-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 20}
-RECIPE("tholin-atm-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 10}:add_ingredient {type = "item", name = "boron-carbide", amount = 4}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("oil-derrick-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 10}
-RECIPE("oil-derrick-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 15}:add_ingredient {type = "item", name = "wall-shield", amount = 8}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}:add_ingredient {type = "item", name = "boron-carbide", amount = 20}
-RECIPE("pumpjack-mk03"):add_ingredient {type = "item", name = "nenbit-matrix", amount = 20}
-RECIPE("pumpjack-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 15}:add_ingredient {type = "item", name = "boron-carbide", amount = 30}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("tholin-plant-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 15}
-RECIPE("tholin-plant-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 20}:add_ingredient {type = "item", name = "wall-shield", amount = 3}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}:add_ingredient {type = "item", name = "boron-carbide", amount = 20}
-RECIPE("lor-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 20}
-RECIPE("lor-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 10}:add_ingredient {type = "item", name = "boron-carbide", amount = 30}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("coalbed-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 20}
-RECIPE("coalbed-mk04"):add_ingredient {type = "item", name = "super-alloy", amount = 10}:add_ingredient {type = "item", name = "boron-carbide", amount = 30}:add_ingredient {type = "item", name = "science-coating", amount = 1}:add_ingredient {type = "item", name = "control-unit", amount = 5}
-RECIPE("fracking-rig"):add_ingredient {type = "item", name = "wall-shield", amount = 5}:add_ingredient {type = "item", name = "science-coating", amount = 2}:add_ingredient {type = "item", name = "control-unit", amount = 5}
+RECIPE("oil-sand-extractor-mk03"):add_ingredient{type = "item", name = "nenbit-matrix", amount = 10}:add_ingredient{type = "item", name = "agitator-mk01", amount = 1}
+RECIPE("oil-sand-extractor-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 10}:add_ingredient{type = "item", name = "wall-shield", amount = 2}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("heavy-oil-refinery-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 20}
+RECIPE("heavy-oil-refinery-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 30}:add_ingredient{type = "item", name = "wall-shield", amount = 5}:add_ingredient{type = "item", name = "science-coating", amount = 2}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("upgrader-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 15}
+RECIPE("upgrader-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 10}:add_ingredient{type = "item", name = "wall-shield", amount = 4}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 3}
+RECIPE("reformer-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 10}  --:add_ingredient({type = "item", name = "sc-unit", amount = 1})
+RECIPE("reformer-mk04"):add_ingredient{type = "item", name = "wall-shield", amount = 2}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}:add_ingredient{type = "item", name = "boron-carbide", amount = 15}
+RECIPE("cracker-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 15}
+RECIPE("cracker-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 20}:add_ingredient{type = "item", name = "wall-shield", amount = 2}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}:add_ingredient{type = "item", name = "boron-carbide", amount = 20}
+RECIPE("tholin-atm-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 20}
+RECIPE("tholin-atm-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 10}:add_ingredient{type = "item", name = "boron-carbide", amount = 4}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("oil-derrick-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 10}
+RECIPE("oil-derrick-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 15}:add_ingredient{type = "item", name = "wall-shield", amount = 8}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}:add_ingredient{type = "item", name = "boron-carbide", amount = 20}
+RECIPE("pumpjack-mk03"):add_ingredient{type = "item", name = "nenbit-matrix", amount = 20}
+RECIPE("pumpjack-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 15}:add_ingredient{type = "item", name = "boron-carbide", amount = 30}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("tholin-plant-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 15}
+RECIPE("tholin-plant-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 20}:add_ingredient{type = "item", name = "wall-shield", amount = 3}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}:add_ingredient{type = "item", name = "boron-carbide", amount = 20}
+RECIPE("lor-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 20}
+RECIPE("lor-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 10}:add_ingredient{type = "item", name = "boron-carbide", amount = 30}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("coalbed-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 20}
+RECIPE("coalbed-mk04"):add_ingredient{type = "item", name = "super-alloy", amount = 10}:add_ingredient{type = "item", name = "boron-carbide", amount = 30}:add_ingredient{type = "item", name = "science-coating", amount = 1}:add_ingredient{type = "item", name = "control-unit", amount = 5}
+RECIPE("fracking-rig"):add_ingredient{type = "item", name = "wall-shield", amount = 5}:add_ingredient{type = "item", name = "science-coating", amount = 2}:add_ingredient{type = "item", name = "control-unit", amount = 5}
 
-RECIPE("automated-screener-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("bio-reactor-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("centrifugal-pan-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}:replace_ingredient("advanced-circuit", "electronic-circuit")
-RECIPE("diamond-mine"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-RECIPE("fusion-reactor-mk01"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+RECIPE("automated-screener-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("bio-reactor-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("centrifugal-pan-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}:replace_ingredient("advanced-circuit", "electronic-circuit")
+RECIPE("diamond-mine"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+RECIPE("fusion-reactor-mk01"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 
-RECIPE("gas-separator-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
+RECIPE("gas-separator-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
 
 if not mods["pyhightech"] then
     if mods["pyrawores"] then
@@ -102,64 +102,64 @@ if not mods["pyhightech"] then
 end
 
 RECIPE("mixer-mk01"):remove_unlock("advanced-mining-facilities"):add_unlock("drilling-fluid-mk01")
-RECIPE("grease-table-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("py-heat-exchanger"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("jig-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("nmf-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("secondary-crusher-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
-RECIPE("thickener-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}:replace_ingredient("electric-engine-unit", "engine-unit")
+RECIPE("grease-table-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("py-heat-exchanger"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("jig-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("nmf-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("secondary-crusher-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
+RECIPE("thickener-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}:replace_ingredient("electric-engine-unit", "engine-unit")
 if not mods["pyrawores"] then
     RECIPE("thickener-mk01"):remove_unlock("advanced-mining-facilities"):add_unlock("vanadium-processing")
 end
-RECIPE("xyhiphoe-pool-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 50}
+RECIPE("xyhiphoe-pool-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 50}
 RECIPE("agitator-mk01"):remove_unlock("advanced-mining-facilities"):add_unlock("vanadium-processing")
 
 --pyfusion mk02
 
 if mods.pyrawores then
-    RECIPE("vacuum-pump-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("agitator-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("thickener-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("hydrocyclone-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("mixer-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("automated-screener-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("secondary-crusher-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("plankton-farm-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("centrifugal-pan-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("jig-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("grease-table-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("compressor-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("gas-separator-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("nmf-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-    RECIPE("py-heat-exchanger-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("vacuum-pump-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("agitator-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("thickener-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("hydrocyclone-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("mixer-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("automated-screener-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("secondary-crusher-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("plankton-farm-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("centrifugal-pan-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("jig-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("grease-table-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("compressor-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("gas-separator-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("nmf-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+    RECIPE("py-heat-exchanger-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
 end
 
 --pyfusion mk03
 
 if mods.pyrawores then
-    RECIPE("vacuum-pump-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("agitator-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("thickener-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("hydrocyclone-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("mixer-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("automated-screener-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("secondary-crusher-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("plankton-farm-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("centrifugal-pan-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("jig-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("grease-table-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("compressor-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("gas-separator-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("nmf-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
-    RECIPE("py-heat-exchanger-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("vacuum-pump-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("agitator-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("thickener-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("hydrocyclone-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("mixer-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("automated-screener-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("secondary-crusher-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("plankton-farm-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("centrifugal-pan-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("jig-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("grease-table-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("compressor-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("gas-separator-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("nmf-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
+    RECIPE("py-heat-exchanger-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 end
 
 ----RECIPES----
 
-if data.raw.recipe["scrude-to-natural-gas"] then RECIPE("scrude-to-natural-gas"):add_ingredient {type = "fluid", name = "vacuum", amount = 100} end
-if data.raw.recipe["scrude-to-light-oil"] then RECIPE("scrude-to-light-oil"):add_ingredient {type = "fluid", name = "vacuum", amount = 100} end
-RECIPE("carbon-black"):add_ingredient {type = "fluid", name = "vacuum", amount = 100}
-if data.raw.recipe["carbon-black-2"] then RECIPE("carbon-black-2"):add_ingredient {type = "fluid", name = "vacuum", amount = 100} end
+if data.raw.recipe["scrude-to-natural-gas"] then RECIPE("scrude-to-natural-gas"):add_ingredient{type = "fluid", name = "vacuum", amount = 100} end
+if data.raw.recipe["scrude-to-light-oil"] then RECIPE("scrude-to-light-oil"):add_ingredient{type = "fluid", name = "vacuum", amount = 100} end
+RECIPE("carbon-black"):add_ingredient{type = "fluid", name = "vacuum", amount = 100}
+if data.raw.recipe["carbon-black-2"] then RECIPE("carbon-black-2"):add_ingredient{type = "fluid", name = "vacuum", amount = 100} end
 RECIPE("small-parts-03"):replace_ingredient("lubricant", "grease")
 RECIPE("mining-molybdenum"):replace_ingredient("coal-gas", "gasoline"):replace_ingredient("lubricant", "drilling-fluid-3")
 RECIPE("mining-molybdenum"):remove_unlock("excavation-2"):add_unlock("excavation-3")
@@ -175,7 +175,7 @@ end
 ----EXCLUSIVE RECIPES----
 
 if mods.pystellarexpedition then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "bitumen-to-vanadium",
         categories = {"upgrader"},
@@ -191,11 +191,11 @@ if mods.pystellarexpedition then
         main_product = "vanadium-oxide",
         subgroup = "py-fusion-items",
         allow_productivity = true,
-        order = "a"
+        order = "a",
     }:add_unlock("zinc-mk04")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol2",
     categories = {"methanol"},
@@ -210,10 +210,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 200},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("methanol-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol3",
     categories = {"methanol"},
@@ -229,10 +229,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 400},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("methanol-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-grease",
     categories = {"hor"},
@@ -247,9 +247,9 @@ RECIPE {
     },
     main_product = "grease",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
 if RECIPE["grease-table-mk04"] then
-    RECIPE("grease-table-mk04"):add_unlock("oil-machines-mk04"):add_ingredient {type = "item", name = "bose-einstein-superfluid", amount = 50}:add_ingredient {type = "item", name = "harmonic-absorber", amount = 10}:add_ingredient {type = "item", name = "pi-josephson-junction", amount = 10}:add_ingredient {type = "item", name = "intelligent-unit", amount = 25}
+    RECIPE("grease-table-mk04"):add_unlock("oil-machines-mk04"):add_ingredient{type = "item", name = "bose-einstein-superfluid", amount = 50}:add_ingredient{type = "item", name = "harmonic-absorber", amount = 10}:add_ingredient{type = "item", name = "pi-josephson-junction", amount = 10}:add_ingredient{type = "item", name = "intelligent-unit", amount = 25}
 end

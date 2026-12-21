@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bolts",
     categories = {"crafting"},
@@ -14,10 +14,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/bolts.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "small-parts-01",
     categories = {"crafting"},
@@ -35,10 +35,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-01.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "small-parts-02",
     categories = {"crafting"},
@@ -59,10 +59,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-02.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("small-parts-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "small-parts-03",
     categories = {"crafting-with-fluid"},
@@ -84,10 +84,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-03.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("small-parts-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "belt",
     categories = {"crafting"},
@@ -104,10 +104,10 @@ RECIPE {
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
     order = "a",
-    allow_productivity = true
+    allow_productivity = true,
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rubber-01",
     categories = {"hor"},
@@ -124,10 +124,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rubber.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rubber-02",
     categories = {"hor"},
@@ -145,10 +145,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rubber.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rubber-03",
     categories = {"hor"},
@@ -166,12 +166,12 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rubber.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber-3")
 
 -- LOW DISTILLATE --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kevlar-2",
     categories = {"upgrader"},
@@ -181,16 +181,16 @@ RECIPE {
         {type = "item",  name = "ppd",                amount = 5},
         {type = "fluid", name = "tpa",                amount = 100},
         {type = "fluid", name = "sulfuric-acid",      amount = 50},
-        {type = "fluid", name = "industrial-solvent", amount = 50}
+        {type = "fluid", name = "industrial-solvent", amount = 50},
     },
     results = {
-        {type = "item", name = "kevlar", amount = 5}
+        {type = "item", name = "kevlar", amount = 5},
     },
-    main_product = "kevlar"
+    main_product = "kevlar",
 }:add_unlock("kevlar-mk02"):replace_ingredient("sulfuric-acid", "dms")
 
 --hidden recipe for oil derricks
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "drilling-fluids",
     categories = {"drilling-fluid"},
@@ -209,12 +209,12 @@ RECIPE {
         {type = "item", name = "soil", amount = 1},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }
 
 --ground boring kerogen
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mining-kerogen",
     categories = {"ground-borer"},
@@ -223,16 +223,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "lubricant",        amount = 100},
         {type = "fluid", name = "drilling-fluid-1", amount = 100},
-        {type = "item",  name = "drill-head",       amount = 1}
+        {type = "item",  name = "drill-head",       amount = 1},
     },
     results = {
-        {type = "item", name = "kerogen", amount = 20}
+        {type = "item", name = "kerogen", amount = 20},
     },
     main_product = "kerogen",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/drilling-kerogen.png",
     icon_size = 64,
     subgroup = "py-drilling",
-    order = "c"
+    order = "c",
 }:add_unlock("excavation-2")
 
 --shale oil to crude?

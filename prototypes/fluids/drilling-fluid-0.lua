@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "drilling-fluid-0",
     categories = {"mixer"},
@@ -15,10 +15,10 @@ RECIPE {
     },
     main_product = "drilling-fluid-0",
     subgroup = "py-petroleum-handling-fluids",
-    order = "h"
+    order = "h",
 }:add_unlock("drilling-fluid-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "drilling-fluid-0",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/drilling-fluid-1.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "h"
+    order = "h",
 }

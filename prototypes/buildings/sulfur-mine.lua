@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sulfur-mine",
     energy_required = 2,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "electric-mining-drill", amount = 5},
         {type = "item", name = "steel-plate",           amount = 60},
         {type = "item", name = "distilator",            amount = 1},
-        {type = "item", name = "electronic-circuit",    amount = 40}
+        {type = "item", name = "electronic-circuit",    amount = 40},
     },
     results = {
-        {type = "item", name = "sulfur-mine", amount = 1}
-    }
+        {type = "item", name = "sulfur-mine", amount = 1},
+    },
 }:add_unlock("sulfur-processing")
 
-ITEM {
+ITEM{
     type = "item",
     name = "sulfur-mine",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/sulfur-mine.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-petroleum-handling-buildings-extras",
     order = "a",
     place_result = "sulfur-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "sulfur-mine",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/sulfur-mine.png",
@@ -46,13 +46,13 @@ ENTITY {
     effect_receiver = {
         -- makes green modules 9x less effective in order to not trivalize the fluid fuel challenge.
         -- 20% consumption is still possible with green beacons later on.
-        base_effect = {consumption = 9}
+        base_effect = {consumption = 9},
     },
     energy_source = {
         type = "fluid",
         effectivity = 1,
         emissions_per_minute = {
-            pollution = 5
+            pollution = 5,
         },
         light_flicker = {
             minimum_light_size = 1.2,
@@ -64,7 +64,7 @@ ENTITY {
         fluid_box = {
             volume = 3000,
             pipe_connections = {
-                {flow_direction = "input", position = {0, 3.0}, direction = defines.direction.south}
+                {flow_direction = "input", position = {0, 3.0}, direction = defines.direction.south},
             },
             pipe_covers = py.pipe_covers(false, true, true, true),
             production_type = "input",
@@ -79,7 +79,7 @@ ENTITY {
                 frequency = 90,
                 starting_vertical_speed = 0.09,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
         },
     },
@@ -89,7 +89,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["sulfur-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -103,15 +103,15 @@ ENTITY {
                     line_length = 8,
                     frame_count = 15,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(12, -16)
+                    shift = util.by_pixel(12, -16),
                 },
 
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pypetroleumhandlinggraphics__/sounds/sulfur-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/sulfur-mine.ogg", volume = 0.3},
-    }
+    },
 }

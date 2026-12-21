@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-froth",
     categories = {"pan"},
@@ -7,18 +7,18 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "pressured-air",    amount = 200},
         {type = "fluid", name = "oil-sand-slurry",  amount = 100},
-        {type = "item",  name = "crushed-oil-sand", amount = 2}
+        {type = "item",  name = "crushed-oil-sand", amount = 2},
     },
     results = {
-        {type = "fluid", name = "bitumen-froth",     amount = 100},
-        {type = "fluid", name = "tailings", amount = 100},
+        {type = "fluid", name = "bitumen-froth", amount = 100},
+        {type = "fluid", name = "tailings",      amount = 100},
     },
     main_product = "bitumen-froth",
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "bitumen-froth",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/bitumen-froth.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

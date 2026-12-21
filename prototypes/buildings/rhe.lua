@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rhe",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 20},
     },
     results = {
-        {type = "item", name = "rhe", amount = 1}
-    }
+        {type = "item", name = "rhe", amount = 1},
+    },
 }:add_unlock("hot-air-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "rhe",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rhe.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-petroleum-handling-buildings-extras",
     order = "b",
     place_result = "rhe",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "rhe",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rhe.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 50
+            pollution = 50,
         },
     },
     energy_usage = "300kW",
@@ -69,8 +69,8 @@ ENTITY {
                     width = 93,
                     height = 31,
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
         },
         animation = {
@@ -81,9 +81,9 @@ ENTITY {
                     height = 209,
                     line_length = 1,
                     --frame_count = 100,
-                    shift = util.by_pixel(4.5, -24)
+                    shift = util.by_pixel(4.5, -24),
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = false,
@@ -94,19 +94,19 @@ ENTITY {
             -- pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -1.95}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -1.95}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             -- pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, 1.95}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, 1.95}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pypetroleumhandlinggraphics__/sounds/rhe.ogg", volume = 0.9},
         idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/rhe.ogg", volume = 0.3},
-    }
+    },
 }

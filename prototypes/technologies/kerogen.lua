@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kerogen",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/kerogen.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             --{'chemical-science-pack', 1},
             --{"production-science-pack", 1}
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

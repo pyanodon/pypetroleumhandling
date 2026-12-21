@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen",
     categories = {"mixer"}, --pyro flotation
@@ -10,15 +10,15 @@ RECIPE {
         {type = "fluid", name = "bitumen-froth", amount = 100},
     },
     results = {
-        {type = "fluid", name = "bitumen",           amount = 250},
+        {type = "fluid", name = "bitumen",  amount = 250},
         {type = "fluid", name = "tailings", amount = 50},
     },
     main_product = "bitumen",
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "bitumen",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/bitumen.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "purified-syngas",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/purified-syngas.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

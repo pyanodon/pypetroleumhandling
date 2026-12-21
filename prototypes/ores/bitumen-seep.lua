@@ -2,27 +2,27 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["bitumen-seep"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["bitumen-seep"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "bitumen-seep",
     richness = false,
-    order = "c"
+    order = "c",
 }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_bitumen_seep_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_bitumen_seep_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (32 * 64^2)"
+        expression = "1 / (32 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -31,17 +31,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_bitumen_seep_starting_area * py_bitumen_seep_desired_frequency * var("control:bitumen-seep:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_bitumen_seep_richness",
-        expression = "2^16 * var('distance') * var('control:bitumen-seep:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:bitumen-seep:richness')",
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "bitumen-seep",
     icon = "__base__/graphics/icons/crude-oil-resource.png",
@@ -58,7 +58,7 @@ ENTITY {
     minable =
     {
         mining_time = 1,
-        results = {}
+        results = {},
         -- {
         --   {
         --     type = "fluid",
@@ -78,7 +78,7 @@ ENTITY {
         -- We return the chance of spawning on any given tile here
         probability_expression = "py_bitumen_seep",
         -- We return the richness here, which is just the quantity the resource tile yields
-        richness_expression = "py_bitumen_seep_richness"
+        richness_expression = "py_bitumen_seep_richness",
     },
     stage_counts = {0},
     stages =
@@ -93,8 +93,8 @@ ENTITY {
             variation_count = 1,
             shift = util.by_pixel(0, -2),
             scale = 0.5,
-        }
+        },
     },
     map_color = {0.78, 0.2, 0.77},
-    map_grid = false
+    map_grid = false,
 }

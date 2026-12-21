@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-distillate-condensing",
     categories = {"lor"},
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "high-distillate", amount = 200},
-        {type = "fluid", name = "gasoline",        amount = 20}
+        {type = "fluid", name = "gasoline",        amount = 20},
     },
     results = {
         {type = "fluid", name = "condensed-distillate", amount = 50},
-        {type = "fluid", name = "naphtha",              amount = 150}
+        {type = "fluid", name = "naphtha",              amount = 150},
     },
     main_product = "naphtha",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "condensed-distillate-separation",
     categories = {"gas-refinery"},
@@ -32,5 +32,5 @@ RECIPE {
     },
     main_product = "petroleum-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk01")

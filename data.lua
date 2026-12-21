@@ -178,7 +178,7 @@ if mods["pyrawores"] then
 else
     data.raw.fluid["hydrogen"].fuel_value = "20kJ"
 end
-local flamethrower_ammo = data.raw["fluid-turret"]["flamethrower-turret"].attack_parameters.fluids--[[@as data.StreamFluidProperties]]
+local flamethrower_ammo = data.raw["fluid-turret"]["flamethrower-turret"].attack_parameters.fluids --[[@as data.StreamFluidProperties]]
 table.insert(flamethrower_ammo, {type = "syngas", damage_modifier = 1.2})
 table.insert(flamethrower_ammo, {type = "refsyngas", damage_modifier = 1.2})
 table.insert(flamethrower_ammo, {type = "methanol", damage_modifier = 1.2})

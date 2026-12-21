@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tar-processing-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tar-processing-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk02.png",
@@ -29,11 +29,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             --{'logistic-science-pack', 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tar-processing-mk03",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk03.png",
@@ -48,6 +48,6 @@ TECHNOLOGY {
             --{'logistic-science-pack', 1},
             --{'chemical-science-pack', 1}
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

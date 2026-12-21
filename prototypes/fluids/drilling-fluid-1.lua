@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "drilling-fluid-1",
     categories = {"mixer"},
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "water",    amount = 1000},
         {type = "item",  name = "sand",     amount = 20},
-        {type = "item",  name = "guar-gum", amount = 1}
+        {type = "item",  name = "guar-gum", amount = 1},
     },
     results = {
         {type = "fluid", name = "drilling-fluid-1", amount = 200},
     },
     main_product = "drilling-fluid-1",
     subgroup = "py-petroleum-handling-fluids",
-    order = "h"
+    order = "h",
 }:add_unlock("drilling-fluid-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "drilling-fluid-1",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/drilling-fluid-2.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "h"
+    order = "h",
 }

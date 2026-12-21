@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloroethanol",
     categories = {"mixer"}, --pyro wet-scrubber
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "ethylene-chlorohydrin", amount = 100},
         {type = "fluid", name = "methanol",              amount = 50},
-        {type = "fluid", name = "water",                 amount = 300}
+        {type = "fluid", name = "water",                 amount = 300},
     },
     results = {
         {type = "fluid", name = "chloroethanol", amount = 100},
     },
     main_product = "chloroethanol",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chloroethanol",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/chloroethanol.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

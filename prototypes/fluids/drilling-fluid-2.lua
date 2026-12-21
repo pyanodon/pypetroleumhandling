@@ -1,5 +1,5 @@
 if mods["pyhightech"] and mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "drilling-fluid-2",
         categories = {"mixer"},
@@ -10,18 +10,18 @@ if mods["pyhightech"] and mods["pyrawores"] then
             {type = "fluid", name = "ethylene-glycol",   amount = 50},
             {type = "fluid", name = "boric-acid",        amount = 100},
             {type = "item",  name = "guar-gum",          amount = 1},
-            {type = "item",  name = "collagen",          amount = 2}
+            {type = "item",  name = "collagen",          amount = 2},
         },
         results = {
             {type = "fluid", name = "drilling-fluid-2", amount = 300},
         },
         main_product = "drilling-fluid-2",
         subgroup = "py-petroleum-handling-fluids",
-        order = "h"
+        order = "h",
     }:add_unlock("drilling-fluid-mk03")
 else
     if mods["pyhightech"] then
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = "drilling-fluid-2",
             categories = {"mixer"},
@@ -32,17 +32,17 @@ else
                 {type = "fluid", name = "ethylene-glycol", amount = 50},
                 {type = "fluid", name = "boric-acid",      amount = 100},
                 {type = "item",  name = "guar-gum",        amount = 1},
-                {type = "item",  name = "collagen",        amount = 2}
+                {type = "item",  name = "collagen",        amount = 2},
             },
             results = {
                 {type = "fluid", name = "drilling-fluid-2", amount = 300},
             },
             main_product = "drilling-fluid-2",
             subgroup = "py-petroleum-handling-fluids",
-            order = "h"
+            order = "h",
         }:add_unlock("drilling-fluid-mk03")
     else
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = "drilling-fluid-2",
             categories = {"mixer"},
@@ -52,19 +52,19 @@ else
                 {type = "fluid", name = "water",           amount = 50},
                 {type = "fluid", name = "ethylene-glycol", amount = 50},
                 {type = "fluid", name = "boric-acid",      amount = 100},
-                {type = "item",  name = "guar-gum",        amount = 1}
+                {type = "item",  name = "guar-gum",        amount = 1},
             },
             results = {
                 {type = "fluid", name = "drilling-fluid-2", amount = 200},
             },
             main_product = "drilling-fluid-2",
             subgroup = "py-petroleum-handling-fluids",
-            order = "h"
+            order = "h",
         }:add_unlock("drilling-fluid-mk03")
     end
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "drilling-fluid-2",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/drilling-fluid-3.png",
@@ -75,5 +75,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "h"
+    order = "h",
 }

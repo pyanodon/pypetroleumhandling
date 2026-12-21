@@ -1,6 +1,6 @@
 --OIL SAND
 
-ITEM {
+ITEM{
     type = "item",
     name = "oil-sand",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/ores/oil-sand.png",
@@ -8,9 +8,9 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-ores",
     order = "a",
-    stack_size = 50
+    stack_size = 50,
 }
-ITEM {
+ITEM{
     type = "item",
     name = "crushed-oil-sand",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/crushed-oil-sand.png",
@@ -18,11 +18,11 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-oil-sand-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
 if mods["pyrawores"] then
-    ITEM {
+    ITEM{
         type = "item",
         name = "sncr-alloy",
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/sncr-alloy.png",
@@ -30,11 +30,11 @@ if mods["pyrawores"] then
         flags = {},
         subgroup = "py-petroleum-handling-items",
         order = "a",
-        stack_size = 100
+        stack_size = 100,
     }
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "small-parts-01",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-01.png",
@@ -56,10 +56,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "small-parts-02",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-02.png",
@@ -80,10 +80,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "small-parts-03",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/small-parts-03.png",
@@ -104,11 +104,11 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 200
+    stack_size = 200,
 }
 
 if mods["pyrawores"] then
-    ITEM {
+    ITEM{
         type = "item",
         name = "ticl4",
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/ticl4.png",
@@ -116,11 +116,11 @@ if mods["pyrawores"] then
         flags = {},
         subgroup = "py-petroleum-handling-items",
         order = "a",
-        stack_size = 100
+        stack_size = 100,
     }
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "carbon-black",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/carbon-black.png",
@@ -128,10 +128,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bolts",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/bolts.png",
@@ -139,10 +139,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rubber",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rubber.png",
@@ -150,10 +150,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "belt",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/belt.png",
@@ -161,10 +161,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guar",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/guar.png",
@@ -172,10 +172,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guar-seeds",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/guar-seeds.png",
@@ -183,10 +183,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guar-gum",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/guar-gum.png",
@@ -194,10 +194,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "soot",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/soot.png",
@@ -205,10 +205,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kerogen",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/kerogen.png",
@@ -218,10 +218,10 @@ ITEM {
     fuel_value = "2MJ",
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "warm-stone-brick",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/warm-stone-brick.png",
@@ -230,10 +230,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "warmer-stone-brick",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/warmer-stone-brick.png",
@@ -242,10 +242,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hot-stone-brick",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-stone-brick.png",
@@ -253,10 +253,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "empty-proto-tholins-vessel",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/empty-proto-tholins-vessel.png",
@@ -264,10 +264,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "th",
-    stack_size = 500
+    stack_size = 500,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "filled-proto-tholins-vessel",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/filled-proto-tholins-vessel.png",
@@ -275,10 +275,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "th",
-    stack_size = 500
+    stack_size = 500,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "filled-tholins-vessel",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/filled-tholins-vessel.png",
@@ -286,10 +286,10 @@ ITEM {
     flags = {},
     subgroup = "py-petroleum-handling-items",
     order = "th",
-    stack_size = 500
+    stack_size = 500,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "capsule",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/space-pod.png",
@@ -302,7 +302,7 @@ ITEM {
     rocket_launch_products = {{
         type = "item",
         name = "filled-tholins-vessel",
-        amount = 500
+        amount = 500,
     }},
-    send_to_orbit_mode = "automated"
+    send_to_orbit_mode = "automated",
 }

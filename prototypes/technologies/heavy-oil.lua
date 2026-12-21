@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "heavy-oil-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/heavy-oil-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "heavy-oil-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/heavy-oil-mk02.png",
@@ -31,8 +31,8 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 --[[TECHNOLOGY {

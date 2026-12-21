@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "residual-mixture-distillation",
     categories = {"distilator"},
@@ -15,7 +15,7 @@ RECIPE {
     },
     main_product = "residual-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
 --residual oil to cracking or hydrotreating to process into lighter hydrocarbons
@@ -26,7 +26,7 @@ RECIPE {
 
 
 --TEMP ENABLE OLD RECIPES--
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "residual-mixture",
     categories = {"mixer"},
@@ -35,17 +35,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "residual-oil", amount = 200},
         {type = "fluid", name = "steam",        amount = 200},
-        {type = "item",  name = "ash",          amount = 10}
+        {type = "item",  name = "ash",          amount = 10},
     },
     results = {
         {type = "fluid", name = "residual-mixture", amount = 100},
     },
     main_product = "residual-mixture",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-distillation")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hot-residual-mixture",
     categories = {"hpf"},
@@ -53,18 +53,18 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "residual-mixture", amount = 100},
-        {type = "item",  name = "coke",             amount = 10}
+        {type = "item",  name = "coke",             amount = 10},
     },
     results = {
         {type = "fluid", name = "hot-residual-mixture", amount = 100},
     },
     main_product = "hot-residual-mixture",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-distillation")
 
 if mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "hot-residual-mixture-to-coke",
         categories = {"upgrader"},
@@ -81,10 +81,10 @@ if mods["pyrawores"] then
         },
         main_product = "coke",
         subgroup = "py-petroleum-handling-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("oil-distillation")
 else
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "hot-residual-mixture-to-coke-2",
         categories = {"upgrader"},
@@ -100,6 +100,6 @@ else
         },
         main_product = "coke",
         subgroup = "py-petroleum-handling-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("oil-distillation")
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "upgrader-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 10},
     },
     results = {
-        {type = "item", name = "upgrader-mk01", amount = 1}
-    }
+        {type = "item", name = "upgrader-mk01", amount = 1},
+    },
 }:add_unlock("oil-machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "upgrader-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "small-parts-02",   amount = 20},
     },
     results = {
-        {type = "item", name = "upgrader-mk02", amount = 1}
-    }
+        {type = "item", name = "upgrader-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "upgrader-mk03",
     energy_required = 2,
@@ -46,11 +46,11 @@ RECIPE {
         {type = "item", name = "small-parts-03",       amount = 30},
     },
     results = {
-        {type = "item", name = "upgrader-mk03", amount = 1}
-    }
+        {type = "item", name = "upgrader-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "upgrader-mk04",
     energy_required = 2,
@@ -61,8 +61,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 20},
     },
     results = {
-        {type = "item", name = "upgrader-mk04", amount = 1}
-    }
+        {type = "item", name = "upgrader-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 for i = 1, 4 do
@@ -70,7 +70,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/upgrader-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -79,10 +79,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -122,8 +122,8 @@ for i = 1, 4 do
                         width = 128,
                         height = 224,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(64, -128),
@@ -138,8 +138,8 @@ for i = 1, 4 do
                         width = 96,
                         height = 224,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
             },
             animation = {
@@ -152,7 +152,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(-48, -64),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/upgrader-mk01/left-mk01-mask.png",
@@ -163,7 +163,7 @@ for i = 1, 4 do
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(-48, -64),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/upgrader-mk01/right-mk01.png",
@@ -173,7 +173,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(80, -64),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/upgrader-mk01/right-mk01-mask.png",
@@ -184,9 +184,9 @@ for i = 1, 4 do
                         animation_speed = 0.6 - (i * 0.1),
                         shift = util.by_pixel(80, -64),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -197,48 +197,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/upgrader.ogg", volume = 1.1},
             idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/upgrader.ogg", volume = 0.3},
-        }
+        },
     }
 end

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fracking",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/fracking.png",
@@ -14,8 +14,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"military-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

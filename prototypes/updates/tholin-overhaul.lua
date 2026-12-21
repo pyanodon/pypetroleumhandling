@@ -5,9 +5,10 @@ data.raw.item.satellite.rocket_launch_products = {{
     name = 'filled-tholins-vessel',
     amount = 500
 }}
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-capsule",
     energy_required = 5,
@@ -24,15 +25,15 @@ RECIPE {
     },
     results =
     {
-        {type = "item", name = "capsule", amount = 1}
+        {type = "item", name = "capsule", amount = 1},
     },
     requester_paste_multiplier = 1,
-    main_product = "capsule"
+    main_product = "capsule",
 }:add_unlock("tholin-mk01")
 
 --Rocket Parts
 
-local lds = RECIPE {
+local lds = RECIPE{
     type = "recipe",
     name = "low-density-structure",
     categories = {"advanced-crafting"},
@@ -42,15 +43,15 @@ local lds = RECIPE {
     {
         {type = "item", name = "iron-plate",   amount = 2},
         {type = "item", name = "plastic-bar",  amount = 10},
-        {type = "item", name = "copper-plate", amount = 10}
+        {type = "item", name = "copper-plate", amount = 10},
     },
     results = {
-        {type = "item", name = "low-density-structure", amount = 5}
+        {type = "item", name = "low-density-structure", amount = 5},
     },
-}:add_ingredient {type = "item", name = "fiberglass", amount = 5}:replace_ingredient("copper-plate", "aerogel")
+}:add_ingredient{type = "item", name = "fiberglass", amount = 5}:replace_ingredient("copper-plate", "aerogel")
 if mods.pyrawores then lds:replace_ingredient("iron-plate", "aluminium-plate") end
 
-local rocket_fuel = RECIPE {
+local rocket_fuel = RECIPE{
     type = "recipe",
     name = "rocket-fuel",
     energy_required = 20,
@@ -59,15 +60,15 @@ local rocket_fuel = RECIPE {
     ingredients =
     {
         {type = "fluid", name = "olefin",   amount = 75},
-        {type = "fluid", name = "gasoline", amount = 50}
+        {type = "fluid", name = "gasoline", amount = 50},
     },
     results = {
-        {type = "item", name = "rocket-fuel", amount = 5}
+        {type = "item", name = "rocket-fuel", amount = 5},
     },
 }
 if mods.pyrawores then rocket_fuel:replace_ingredient("olefin", "oxygen"):replace_ingredient("gasoline", "kerosene") end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rocket-part",
     energy_required = 3,
@@ -78,14 +79,14 @@ RECIPE {
     {
         {type = "item", name = "speed-module",          amount = 1},
         {type = "item", name = "low-density-structure", amount = 4},
-        {type = "item", name = "rocket-fuel",           amount = 10}
+        {type = "item", name = "rocket-fuel",           amount = 10},
     },
     results = {
-        {type = "item", name = "rocket-part", amount = 1}
+        {type = "item", name = "rocket-part", amount = 1},
     },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rocket-silo",
     enabled = false,
@@ -96,33 +97,33 @@ RECIPE {
         {type = "item", name = "concrete",             amount = 1000},
         {type = "item", name = "niobium-pipe",         amount = 50},
         {type = "item", name = "advanced-circuit",     amount = 100},
-        {type = "item", name = "electric-engine-unit", amount = 100}
+        {type = "item", name = "electric-engine-unit", amount = 100},
     },
     energy_required = 30,
     results = {
-        {type = "item", name = "rocket-silo", amount = 1}
+        {type = "item", name = "rocket-silo", amount = 1},
     },
-    requester_paste_multiplier = 1
-}:add_ingredient {type = "item", name = "titanium-plate", amount = 500}
+    requester_paste_multiplier = 1,
+}:add_ingredient{type = "item", name = "titanium-plate", amount = 500}
 
 
 data.raw.technology["rocket-silo"].prerequisites = {
     "rocket-fuel",
-    "low-density-structure"
+    "low-density-structure",
 }
 
-data.raw.technology["rocket-silo"].unit--[[@cast -?]].ingredients = {
+data.raw.technology["rocket-silo"].unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
     {"chemical-science-pack",   1},
-    {"military-science-pack",   1}
+    {"military-science-pack",   1},
 }
 
 
 data.raw["rocket-silo"]["rocket-silo"].to_be_inserted_to_rocket_inventory_size = 5
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-proto-tholins-vessel",
     categories = {"crafting-with-fluid"},
@@ -135,9 +136,9 @@ RECIPE {
         {type = "item", name = "empty-proto-tholins-vessel", amount = 5},
     },
 
-}:add_unlock("tholin-mk01"):add_ingredient {type = "fluid", name = "vacuum", amount = 70}:add_ingredient {type = "item", name = "glass", amount = 4}
+}:add_unlock("tholin-mk01"):add_ingredient{type = "fluid", name = "vacuum", amount = 70}:add_ingredient{type = "item", name = "glass", amount = 4}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fill-proto-tholins-vessel",
     categories = {"crafting-with-fluid"},
@@ -153,7 +154,7 @@ RECIPE {
 
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-tholins-vessel",
     categories = {"crafting-with-fluid"},

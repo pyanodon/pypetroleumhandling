@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "retorter",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         --{type = "item", name = "small-parts-03", amount = 200},
     },
     results = {
-        {type = "item", name = "retorter", amount = 1}
-    }
+        {type = "item", name = "retorter", amount = 1},
+    },
 }:add_unlock("kerogen")
 
-ITEM {
+ITEM{
     type = "item",
     name = "retorter",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/retorter.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-petroleum-handling-buildings-extras",
     order = "b",
     place_result = "retorter",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "retorter",
     fixed_recipe = "kerogen-extraction",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 50
+            pollution = 50,
         },
     },
     energy_usage = "2100kW",
@@ -71,8 +71,8 @@ ENTITY {
                     height = 150,
                     run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(174, -182),
@@ -89,8 +89,8 @@ ENTITY {
                     height = 150,
                     run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(47, -111),
@@ -107,8 +107,8 @@ ENTITY {
                     height = 150,
                     run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(181.5, -1),
@@ -125,8 +125,8 @@ ENTITY {
                     height = 150,
                     run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(185, 161.5),
@@ -143,8 +143,8 @@ ENTITY {
                     height = 150,
                     run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(110.5, 102.5),
@@ -160,8 +160,8 @@ ENTITY {
                     height = 64,
                     --run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(-36, -232),
@@ -177,8 +177,8 @@ ENTITY {
                     height = 64,
                     --run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = util.by_pixel(-145.5, 103),
@@ -194,8 +194,8 @@ ENTITY {
                     height = 192,
                     --run_mode = "forward-then-backward",
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
         },
         animation = {
@@ -205,9 +205,9 @@ ENTITY {
                     width = 487,
                     height = 491,
                     frame_count = 1,
-                    shift = util.by_pixel(2, -4)
+                    shift = util.by_pixel(2, -4),
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = false,
@@ -218,33 +218,33 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, -7.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, -7.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-7.0, 1.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "input", position = {-7.0, 1.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, 7.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, 7.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {7.0, -1.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {7.0, -1.0}, direction = defines.direction.east}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {filename = "__pypetroleumhandlinggraphics__/sounds/retorter.ogg", volume = 1.4, audible_distance_modifier = 0.22,},
-        idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/retorter.ogg", volume = 0.05, audible_distance_modifier = 0.22,},
-    }
+        sound = {filename = "__pypetroleumhandlinggraphics__/sounds/retorter.ogg", volume = 1.4, audible_distance_modifier = 0.22},
+        idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/retorter.ogg", volume = 0.05, audible_distance_modifier = 0.22},
+    },
 }

@@ -1,110 +1,110 @@
-data:extend {
+data:extend{
     {
         type = "item-group",
         name = "py-petroleum-handling",
         order = "v",
         icon = "__pypetroleumhandlinggraphics__/graphics/technology/item-group.png",
-        icon_size = 64
+        icon_size = 64,
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-buildings-mk01",
         group = "py-petroleum-handling",
-        order = "a-a"
+        order = "a-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-buildings-mk02",
         group = "py-petroleum-handling",
-        order = "a-b"
+        order = "a-b",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-buildings-mk03",
         group = "py-petroleum-handling",
-        order = "a-c"
+        order = "a-c",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-buildings-mk04",
         group = "py-petroleum-handling",
-        order = "a-d"
+        order = "a-d",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-buildings-extras",
         group = "py-petroleum-handling",
-        order = "a-e"
+        order = "a-e",
     },
     ------------ORES----------
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-ores",
         group = "py-petroleum-handling",
-        order = "z-a"
+        order = "z-a",
     },
     ------------LIQUIDS----------
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-fluids",
         group = "py-petroleum-handling",
-        order = "d-a"
+        order = "d-a",
     },
     ------------RECIPES----------
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-oil-sand-recipes",
         group = "py-petroleum-handling",
-        order = "f-a"
+        order = "f-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-scrude-recipes",
         group = "py-petroleum-handling",
-        order = "g-a"
+        order = "g-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-recipes",
         group = "py-petroleum-handling",
-        order = "h-a"
+        order = "h-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-plastic-recipes",
         group = "py-petroleum-handling",
-        order = "i-a"
+        order = "i-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-lubricant-recipes",
         group = "py-petroleum-handling",
-        order = "i-b"
+        order = "i-b",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-tholin-recipes",
         group = "py-petroleum-handling",
-        order = "j-a"
+        order = "j-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-hot-air",
         group = "py-petroleum-handling",
-        order = "k-a"
+        order = "k-a",
     },
     ------------ITEMS----------
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-oil-sand-items",
         group = "py-petroleum-handling",
-        order = "e-a"
+        order = "e-a",
     },
     {
         type = "item-subgroup",
         name = "py-petroleum-handling-items",
         group = "py-petroleum-handling",
-        order = "e-b"
+        order = "e-b",
     },
 }
 

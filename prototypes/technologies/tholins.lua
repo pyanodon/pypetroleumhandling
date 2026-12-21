@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tholin-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/tholin-01.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"military-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tholin-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/tholin-02.png",
@@ -35,11 +35,11 @@ TECHNOLOGY {
             {"military-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tholin-mk03",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/tholin-03.png",
@@ -57,11 +57,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tholin-mk04",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/tholin-04.png",
@@ -80,6 +80,6 @@ TECHNOLOGY {
             {"utility-science-pack",    1},
             {"space-science-pack",      1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -17,10 +17,11 @@ RECIPE {
     subgroup = "py-petroleum-handling-tholin-recipes",
     order = "a"
 }:add_unlock("tholin-mk01")
-]] --
+]]
+   --
 --end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tholins",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/tholins.png",
@@ -31,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

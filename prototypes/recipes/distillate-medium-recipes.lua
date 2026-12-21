@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "medium-distillate-to-stripped-distillate",
     categories = {"lor"},
@@ -13,10 +13,10 @@ RECIPE {
     },
     main_product = "stripped-distillate",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-light-oil",
     categories = {"compressor"},
@@ -25,19 +25,19 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "stripped-distillate", amount = 100},
         {type = "fluid", name = "water",               amount = 600},
-        {type = "fluid", name = "gasoline",            amount = 5}
+        {type = "fluid", name = "gasoline",            amount = 5},
     },
     results = {
         {type = "fluid", name = "light-oil",    amount = 300},
         {type = "fluid", name = "residual-oil", amount = 50},
-        {type = "fluid", name = "steam",        amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600}
+        {type = "fluid", name = "steam",        amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600},
     },
     main_product = "light-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-gasoline",
     categories = {"lor"},
@@ -52,10 +52,10 @@ RECIPE {
     },
     main_product = "gasoline",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-methanol",
     categories = {"lor"},
@@ -70,10 +70,10 @@ RECIPE {
     },
     main_product = "methanol",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-olefin",
     categories = {"lor"},
@@ -88,10 +88,10 @@ RECIPE {
     },
     main_product = "olefin",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-fuel-oil",
     categories = {"lor"},
@@ -106,5 +106,5 @@ RECIPE {
     },
     main_product = "fuel-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk03")

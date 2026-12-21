@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purified-natural-gas",
     categories = {"gas-separator"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "purified-natural-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purified-natural-gas",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/purified-natural-gas.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-gum-plantation",
     energy_required = 5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 30},
     },
     results = {
-        {type = "item", name = "guar-gum-plantation", amount = 1}
-    }
+        {type = "item", name = "guar-gum-plantation", amount = 1},
+    },
 }:add_unlock("guar")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-gum-plantation-mk02",
     energy_required = 5,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "small-parts-02",      amount = 50},
     },
     results = {
-        {type = "item", name = "guar-gum-plantation-mk02", amount = 1}
-    }
+        {type = "item", name = "guar-gum-plantation-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-gum-plantation-mk03",
     energy_required = 5,
@@ -47,11 +47,11 @@ RECIPE {
         {type = "item", name = "plastic-bar",              amount = 100},
     },
     results = {
-        {type = "item", name = "guar-gum-plantation-mk03", amount = 1}
-    }
+        {type = "item", name = "guar-gum-plantation-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-gum-plantation-mk04",
     energy_required = 5,
@@ -62,8 +62,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",               amount = 15},
     },
     results = {
-        {type = "item", name = "guar-gum-plantation-mk04", amount = 1}
-    }
+        {type = "item", name = "guar-gum-plantation-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 local usage_table = {400, 600, 1000, 1500}
@@ -73,7 +73,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/guar-gum-plantation-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -82,10 +82,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-extras",
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -106,7 +106,7 @@ for i = 1, 4 do
         energy_source = {
             type = "electric",
             usage_priority = "secondary-input",
-            emissions_per_minute = {pollution = -35}
+            emissions_per_minute = {pollution = -35},
         },
         energy_usage = usage_table[i] .. "kW",
         graphics_set = {
@@ -120,7 +120,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         shift = util.by_pixel(-48, -6),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/left-mask.png",
@@ -131,7 +131,7 @@ for i = 1, 4 do
                         animation_speed = 0.3,
                         shift = util.by_pixel(-48, -6),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/right.png",
@@ -141,7 +141,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         shift = util.by_pixel(64, -6),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/right-mask.png",
@@ -152,7 +152,7 @@ for i = 1, 4 do
                         animation_speed = 0.3,
                         shift = util.by_pixel(64, -6),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/sh-left.png",
@@ -163,7 +163,7 @@ for i = 1, 4 do
                         animation_speed = 0.3,
                         draw_as_shadow = true,
                         shift = util.by_pixel(-48, 4),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/guar-gum-plantation/sh-right.png",
@@ -174,10 +174,10 @@ for i = 1, 4 do
                         animation_speed = 0.3,
                         draw_as_shadow = true,
                         shift = util.by_pixel(64, 4),
-                        allow_reducing_frames = true
-                    }
-                }
-            }
+                        allow_reducing_frames = true,
+                    },
+                },
+            },
         },
 
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -187,34 +187,34 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
-            }
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
+            },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/guar-gum.ogg", volume = 1.4},
-            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/guar-gum.ogg", volume = 0.3}
+            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/guar-gum.ogg", volume = 0.3},
         },
     }
 end

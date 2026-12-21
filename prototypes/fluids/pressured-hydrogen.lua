@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "pressured-hydrogen",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/pressured-hydrogen.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-hydrogen",
     categories = {"rectisol"},
@@ -20,11 +20,11 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "hydrogen", amount = 500},
         {type = "fluid", name = "water",    amount = 600},
-        {type = "fluid", name = "gasoline", amount = 5}
+        {type = "fluid", name = "gasoline", amount = 5},
     },
     results = {
         {type = "fluid", name = "pressured-hydrogen", amount = 50},
-        {type = "fluid", name = "steam",              amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600}
+        {type = "fluid", name = "steam",              amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600},
     },
     main_product = "pressured-hydrogen",
     subgroup = "py-petroleum-handling-fluids",

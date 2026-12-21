@@ -1,4 +1,4 @@
-ENTITY {
+ENTITY{
     type = "resource",
     name = "oil-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/oil-mk01.png",
@@ -20,8 +20,8 @@ ENTITY {
                 type = "fluid",
                 name = "crude-oil",
                 amount = 100,
-            }
-        }
+            },
+        },
     },
     collision_box = {{-2.4, -2.4}, {2.4, 2.4}},
     selection_box = {{-2.4, -2.4}, {2.4, 2.4}},
@@ -35,9 +35,9 @@ ENTITY {
             width = 160,
             height = 160,
             frame_count = 1,
-            variation_count = 1
-        }
+            variation_count = 1,
+        },
     },
     map_color = {r = 0.1, g = 0.1, b = 0.1},
-    map_grid = false
+    map_grid = false,
 }

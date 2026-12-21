@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethylene-glycol",
     categories = {"mixer"}, --pyro scrubber
@@ -8,17 +8,17 @@ RECIPE {
         {type = "fluid", name = "slacked-lime",  amount = 20},
         {type = "fluid", name = "chloroethanol", amount = 100},
         {type = "fluid", name = "water",         amount = 100},
-        {type = "item",  name = "pure-sand",     amount = 5}
+        {type = "item",  name = "pure-sand",     amount = 5},
     },
     results = {
         {type = "fluid", name = "ethylene-glycol", amount = 150},
     },
     main_product = "ethylene-glycol",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ethylene-glycol",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/ethylene-glycol.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

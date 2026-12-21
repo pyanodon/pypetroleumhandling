@@ -8,98 +8,98 @@ RECIPE("olefin-plant"):remove_unlock("fuel-production")
 
 RECIPE("thickener-mk01"):remove_unlock("molybdenum-processing"):add_unlock("vanadium-processing")
 
-RECIPE("oil-sand-extractor-mk01"):add_ingredient {type = "item", name = "lead-plate", amount = 15}:add_ingredient {type = "item", name = "nexelit-plate", amount = 5}
-RECIPE("oil-sand-extractor-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("oil-sand-extractor-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 20}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("oil-sand-extractor-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 20}
-RECIPE("heavy-oil-refinery-mk01"):add_ingredient {type = "item", name = "lead-plate", amount = 10} --:add_ingredient({type = "item", name = "chromium", amount = 10})
-RECIPE("heavy-oil-refinery-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("heavy-oil-refinery-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}:add_ingredient {type = "item", name = "py-heat-exchanger", amount = 1}
-RECIPE("heavy-oil-refinery-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
+RECIPE("oil-sand-extractor-mk01"):add_ingredient{type = "item", name = "lead-plate", amount = 15}:add_ingredient{type = "item", name = "nexelit-plate", amount = 5}
+RECIPE("oil-sand-extractor-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("oil-sand-extractor-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 20}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("oil-sand-extractor-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 20}
+RECIPE("heavy-oil-refinery-mk01"):add_ingredient{type = "item", name = "lead-plate", amount = 10}  --:add_ingredient({type = "item", name = "chromium", amount = 10})
+RECIPE("heavy-oil-refinery-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("heavy-oil-refinery-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}:add_ingredient{type = "item", name = "py-heat-exchanger", amount = 1}
+RECIPE("heavy-oil-refinery-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
 --RECIPE("upgrader-mk01"):add_ingredient({type = "item", name = "lead-plate", amount = 15}):add_ingredient({type = "item", name = "chromium", amount = 5})
-RECIPE("upgrader-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "lead-plate", amount = 20}
-RECIPE("upgrader-mk03"):add_ingredient {type = "item", name = "titanium-plate", amount = 20}:add_ingredient {type = "item", name = "stainless-steel", amount = 15}
-RECIPE("upgrader-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 30}
+RECIPE("upgrader-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "lead-plate", amount = 20}
+RECIPE("upgrader-mk03"):add_ingredient{type = "item", name = "titanium-plate", amount = 20}:add_ingredient{type = "item", name = "stainless-steel", amount = 15}
+RECIPE("upgrader-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 30}
 --RECIPE("reformer-mk01"):add_ingredient({type = "item", name = "lead-plate", amount = 15}):add_ingredient({type = "item", name = "titanium-plate", amount = 5})
-RECIPE("reformer-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("reformer-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 20}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("reformer-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 20}
-RECIPE("cracker-mk01"):add_ingredient {type = "item", name = "lead-plate", amount = 10}:add_ingredient {type = "item", name = "titanium-plate", amount = 10}
-RECIPE("cracker-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("cracker-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}:add_ingredient {type = "item", name = "py-heat-exchanger", amount = 1}
-RECIPE("cracker-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("tholin-atm-mk01"):add_ingredient {type = "item", name = "glass", amount = 15}:add_ingredient {type = "item", name = "nexelit-plate", amount = 5}
-RECIPE("tholin-atm-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "lead-plate", amount = 20}
-RECIPE("tholin-atm-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}:add_ingredient {type = "item", name = "py-heat-exchanger", amount = 1}
-RECIPE("tholin-atm-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("oil-derrick-mk01"):add_ingredient {type = "item", name = "tin-plate", amount = 10}
-RECIPE("oil-derrick-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 30}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("oil-derrick-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 30}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("oil-derrick-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 45}
-RECIPE("pumpjack-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "titanium-plate", amount = 20}
-RECIPE("pumpjack-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}:add_ingredient {type = "item", name = "molybdenum-plate", amount = 15}
-RECIPE("pumpjack-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("tholin-plant-mk01"):add_ingredient {type = "item", name = "glass", amount = 15}:add_ingredient {type = "item", name = "nexelit-plate", amount = 5}
-RECIPE("tholin-plant-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "lead-plate", amount = 20}
-RECIPE("tholin-plant-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("tholin-plant-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("lor-mk01"):add_ingredient {type = "item", name = "lead-plate", amount = 10}:add_ingredient {type = "item", name = "duralumin", amount = 10}
-RECIPE("lor-mk02"):add_ingredient {type = "item", name = "nichrome", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 100}
-RECIPE("lor-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 20}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("lor-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("coalbed-mk01"):add_ingredient {type = "item", name = "glass", amount = 50}:add_ingredient {type = "item", name = "nexelit-plate", amount = 5}
-RECIPE("coalbed-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 40}:add_ingredient {type = "item", name = "titanium-plate", amount = 50}
-RECIPE("coalbed-mk03"):add_ingredient {type = "item", name = "stainless-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 50}
-RECIPE("coalbed-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 30}
-RECIPE("tar-extractor-mk01"):add_ingredient {type = "item", name = "lead-plate", amount = 15}:add_ingredient {type = "item", name = "chromium", amount = 5}
-RECIPE("tar-extractor-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "lead-plate", amount = 20}
-RECIPE("tar-extractor-mk03"):add_ingredient {type = "item", name = "titanium-plate", amount = 20}:add_ingredient {type = "item", name = "stainless-steel", amount = 15}
-RECIPE("tar-extractor-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 30}
-RECIPE("gas-refinery-mk01"):add_ingredient {type = "item", name = "glass", amount = 15}:add_ingredient {type = "item", name = "duralumin", amount = 5}
-RECIPE("gas-refinery-mk02"):add_ingredient {type = "item", name = "duralumin", amount = 20}:add_ingredient {type = "item", name = "lead-plate", amount = 20}
-RECIPE("gas-refinery-mk03"):add_ingredient {type = "item", name = "super-steel", amount = 25}:add_ingredient {type = "item", name = "aluminium-plate", amount = 40}
-RECIPE("gas-refinery-mk04"):add_ingredient {type = "item", name = "super-steel", amount = 25}
-RECIPE("fracking-rig"):add_ingredient {type = "item", name = "super-steel", amount = 100}
+RECIPE("reformer-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("reformer-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 20}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("reformer-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 20}
+RECIPE("cracker-mk01"):add_ingredient{type = "item", name = "lead-plate", amount = 10}:add_ingredient{type = "item", name = "titanium-plate", amount = 10}
+RECIPE("cracker-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("cracker-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}:add_ingredient{type = "item", name = "py-heat-exchanger", amount = 1}
+RECIPE("cracker-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("tholin-atm-mk01"):add_ingredient{type = "item", name = "glass", amount = 15}:add_ingredient{type = "item", name = "nexelit-plate", amount = 5}
+RECIPE("tholin-atm-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "lead-plate", amount = 20}
+RECIPE("tholin-atm-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}:add_ingredient{type = "item", name = "py-heat-exchanger", amount = 1}
+RECIPE("tholin-atm-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("oil-derrick-mk01"):add_ingredient{type = "item", name = "tin-plate", amount = 10}
+RECIPE("oil-derrick-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 30}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("oil-derrick-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 30}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("oil-derrick-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 45}
+RECIPE("pumpjack-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "titanium-plate", amount = 20}
+RECIPE("pumpjack-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}:add_ingredient{type = "item", name = "molybdenum-plate", amount = 15}
+RECIPE("pumpjack-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("tholin-plant-mk01"):add_ingredient{type = "item", name = "glass", amount = 15}:add_ingredient{type = "item", name = "nexelit-plate", amount = 5}
+RECIPE("tholin-plant-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "lead-plate", amount = 20}
+RECIPE("tholin-plant-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("tholin-plant-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("lor-mk01"):add_ingredient{type = "item", name = "lead-plate", amount = 10}:add_ingredient{type = "item", name = "duralumin", amount = 10}
+RECIPE("lor-mk02"):add_ingredient{type = "item", name = "nichrome", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 100}
+RECIPE("lor-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 20}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("lor-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("coalbed-mk01"):add_ingredient{type = "item", name = "glass", amount = 50}:add_ingredient{type = "item", name = "nexelit-plate", amount = 5}
+RECIPE("coalbed-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 40}:add_ingredient{type = "item", name = "titanium-plate", amount = 50}
+RECIPE("coalbed-mk03"):add_ingredient{type = "item", name = "stainless-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 50}
+RECIPE("coalbed-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 30}
+RECIPE("tar-extractor-mk01"):add_ingredient{type = "item", name = "lead-plate", amount = 15}:add_ingredient{type = "item", name = "chromium", amount = 5}
+RECIPE("tar-extractor-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "lead-plate", amount = 20}
+RECIPE("tar-extractor-mk03"):add_ingredient{type = "item", name = "titanium-plate", amount = 20}:add_ingredient{type = "item", name = "stainless-steel", amount = 15}
+RECIPE("tar-extractor-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 30}
+RECIPE("gas-refinery-mk01"):add_ingredient{type = "item", name = "glass", amount = 15}:add_ingredient{type = "item", name = "duralumin", amount = 5}
+RECIPE("gas-refinery-mk02"):add_ingredient{type = "item", name = "duralumin", amount = 20}:add_ingredient{type = "item", name = "lead-plate", amount = 20}
+RECIPE("gas-refinery-mk03"):add_ingredient{type = "item", name = "super-steel", amount = 25}:add_ingredient{type = "item", name = "aluminium-plate", amount = 40}
+RECIPE("gas-refinery-mk04"):add_ingredient{type = "item", name = "super-steel", amount = 25}
+RECIPE("fracking-rig"):add_ingredient{type = "item", name = "super-steel", amount = 100}
 --RECIPE("retorter"):replace_ingredient("steel-plate", "super-steel"):add_ingredient({type = "item", name = "glass", amount = 120}):add_ingredient({type = "item", name = "nexelit-plate", amount = 50})
-RECIPE("guar-gum-plantation-mk03"):add_ingredient {type = "item", name = "molybdenum-plate", amount = 20}
+RECIPE("guar-gum-plantation-mk03"):add_ingredient{type = "item", name = "molybdenum-plate", amount = 20}
 RECIPE("compressor-mk01"):remove_unlock("fluid-processing-machines-1"):add_unlock("fluid-processing-machines-2")
 RECIPE("centrifugal-pan-mk01"):remove_unlock("machines-mk03"):add_unlock("oil-sands")
 RECIPE("oleo-heavy"):remove_unlock("mukmoux"):add_unlock("heavy-oil-mk02")
 
-RECIPE("bof-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("casting-unit-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("eaf-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("electrolyzer-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("flotation-cell-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("hydroclassifier-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("impact-crusher-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("leaching-station-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("scrubber-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
-RECIPE("wet-scrubber-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 10}
+RECIPE("bof-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("casting-unit-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("eaf-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("electrolyzer-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("flotation-cell-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("hydroclassifier-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("impact-crusher-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("leaching-station-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("scrubber-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
+RECIPE("wet-scrubber-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 10}
 
-RECIPE("bof-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("casting-unit-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("eaf-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("electrolyzer-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("flotation-cell-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("hydroclassifier-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("impact-crusher-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("leaching-station-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("scrubber-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("wet-scrubber-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("py-logistic-robot-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
-RECIPE("py-construction-robot-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 10}
+RECIPE("bof-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("casting-unit-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("eaf-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("electrolyzer-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("flotation-cell-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("hydroclassifier-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("impact-crusher-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("leaching-station-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("scrubber-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("wet-scrubber-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("py-logistic-robot-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
+RECIPE("py-construction-robot-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 10}
 
-RECIPE("bof-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("casting-unit-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("eaf-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("electrolyzer-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("flotation-cell-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("hydroclassifier-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("impact-crusher-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("leaching-station-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("scrubber-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("wet-scrubber-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
+RECIPE("bof-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("casting-unit-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("eaf-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("electrolyzer-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("flotation-cell-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("hydroclassifier-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("impact-crusher-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("leaching-station-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("scrubber-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("wet-scrubber-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
 
 RECIPE("chemical-plant-mk02"):remove_unlock("machines-mk03"):add_unlock("oil-machines-mk02")
 RECIPE("chemical-plant-mk03"):remove_unlock("machines-mk04"):add_unlock("oil-machines-mk03")
@@ -113,37 +113,37 @@ RECIPE("bitumen"):replace_category("mixer", "flotation")
 RECIPE("chloroethanol"):replace_category("mixer", "wet-scrubber")
 RECIPE("ethylene-glycol"):replace_category("mixer", "scrubber")
 RECIPE("py-tank-10000"):replace_ingredient("iron-plate", "duralumin"):replace_ingredient("steel-plate", "lead-plate")
-if RECIPE["bitumen-to-scrude"] then RECIPE("bitumen-to-scrude"):replace_ingredient("chromium", "sncr-alloy"):add_ingredient {type = "fluid", name = "hydrogen", amount = 100} end
+if RECIPE["bitumen-to-scrude"] then RECIPE("bitumen-to-scrude"):replace_ingredient("chromium", "sncr-alloy"):add_ingredient{type = "fluid", name = "hydrogen", amount = 100} end
 if RECIPE["tar-to-scrude"] then RECIPE("tar-to-scrude"):replace_ingredient("chromium", "ticl4") end
 if RECIPE["extract-sulfur-scrude"] then RECIPE("extract-sulfur-scrude"):replace_ingredient("copper-plate", "nickel-plate") end
-RECIPE("small-parts-02"):add_ingredient {type = "item", name = "duralumin", amount = 1}:add_ingredient {type = "item", name = "glass", amount = 1}:add_ingredient {type = "item", name = "titanium-plate", amount = 2}:add_ingredient {type = "item", name = "tin-plate", amount = 1}:replace_ingredient("steel-plate", "stainless-steel")
-RECIPE("small-parts-03"):add_ingredient {type = "item", name = "aluminium-plate", amount = 2}:add_ingredient {type = "item", name = "glass", amount = 2}:add_ingredient {type = "item", name = "tin-plate", amount = 3}:replace_ingredient("steel-plate", "super-steel")
+RECIPE("small-parts-02"):add_ingredient{type = "item", name = "duralumin", amount = 1}:add_ingredient{type = "item", name = "glass", amount = 1}:add_ingredient{type = "item", name = "titanium-plate", amount = 2}:add_ingredient{type = "item", name = "tin-plate", amount = 1}:replace_ingredient("steel-plate", "stainless-steel")
+RECIPE("small-parts-03"):add_ingredient{type = "item", name = "aluminium-plate", amount = 2}:add_ingredient{type = "item", name = "glass", amount = 2}:add_ingredient{type = "item", name = "tin-plate", amount = 3}:replace_ingredient("steel-plate", "super-steel")
 RECIPE("polybutadiene"):replace_ingredient("copper-plate", "titanium-plate")
 if RECIPE["heavy-oil-to-gasoline"] then RECIPE("heavy-oil-to-gasoline"):replace_ingredient("nichrome", "ticl4") end
-RECIPE("rubber-03"):add_ingredient {type = "item", name = "salt", amount = 10}
-if RECIPE["heavy-oil-to-natural-gas"] then RECIPE("heavy-oil-to-natural-gas"):add_ingredient {type = "item", name = "nickel-plate", amount = 1} end
-if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-olefins"):remove_ingredient("nichrome"):add_ingredient {type = "item", name = "titanium-plate", amount = 5} end
-if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-light-oil"):remove_ingredient("nichrome"):add_ingredient {type = "item", name = "titanium-plate", amount = 5} end
-if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-benzene"):remove_ingredient("nichrome"):add_ingredient {type = "item", name = "titanium-plate", amount = 5} end
+RECIPE("rubber-03"):add_ingredient{type = "item", name = "salt", amount = 10}
+if RECIPE["heavy-oil-to-natural-gas"] then RECIPE("heavy-oil-to-natural-gas"):add_ingredient{type = "item", name = "nickel-plate", amount = 1} end
+if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-olefins"):remove_ingredient("nichrome"):add_ingredient{type = "item", name = "titanium-plate", amount = 5} end
+if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-light-oil"):remove_ingredient("nichrome"):add_ingredient{type = "item", name = "titanium-plate", amount = 5} end
+if RECIPE["processed-light-oil-to-olefins"] then RECIPE("processed-light-oil-to-benzene"):remove_ingredient("nichrome"):add_ingredient{type = "item", name = "titanium-plate", amount = 5} end
 RECIPE("ethylene-chlorohydrin"):replace_ingredient("copper-plate", "silver-plate"):replace_ingredient("carbon-dioxide", "chlorine")
-RECIPE("drilling-fluid-1"):add_ingredient {type = "item", name = "copper-ore", amount = 5}
+RECIPE("drilling-fluid-1"):add_ingredient{type = "item", name = "copper-ore", amount = 5}
 RECIPE("drilling-fluid-2"):replace_ingredient("water", "hydrogen-chloride")
-RECIPE("drilling-fluid-3"):add_ingredient {type = "item", name = "salt", amount = 20}
-RECIPE("bitumen-gasification"):add_ingredient {type = "fluid", name = "oxygen", amount = 50}
-if RECIPE["kerogen-2"] then RECIPE("kerogen-2"):remove_ingredient("niobium-pipe"):add_ingredient {type = "item", name = "super-steel", amount = 3} end
-RECIPE("mining-aluminium"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 100}
-RECIPE("mining-chromium"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
+RECIPE("drilling-fluid-3"):add_ingredient{type = "item", name = "salt", amount = 20}
+RECIPE("bitumen-gasification"):add_ingredient{type = "fluid", name = "oxygen", amount = 50}
+if RECIPE["kerogen-2"] then RECIPE("kerogen-2"):remove_ingredient("niobium-pipe"):add_ingredient{type = "item", name = "super-steel", amount = 3} end
+RECIPE("mining-aluminium"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-2", amount = 100}
+RECIPE("mining-chromium"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-2", amount = 150}
 --RECIPE("mining-copper"):replace_ingredient("lubricant", "drilling-fluid-1")
-RECIPE("mining-iron"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 150}
-RECIPE("mining-lead"):replace_ingredient("coal-gas", "acetylene"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 100}
-RECIPE("mining-nickel"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
-RECIPE("mining-tin"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 150}:replace_ingredient("coal-gas", "steam")
-RECIPE("mining-titanium"):replace_ingredient("coal-gas", "acetylene"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-1", amount = 100}
-RECIPE("mining-zinc"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient {type = "fluid", name = "drilling-fluid-2", amount = 150}
+RECIPE("mining-iron"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-1", amount = 150}
+RECIPE("mining-lead"):replace_ingredient("coal-gas", "acetylene"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-1", amount = 100}
+RECIPE("mining-nickel"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-2", amount = 150}
+RECIPE("mining-tin"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-1", amount = 150}:replace_ingredient("coal-gas", "steam")
+RECIPE("mining-titanium"):replace_ingredient("coal-gas", "acetylene"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-1", amount = 100}
+RECIPE("mining-zinc"):replace_ingredient("coal-gas", "syngas"):remove_ingredient("lubricant"):add_ingredient{type = "fluid", name = "drilling-fluid-2", amount = 150}
 
 --RECIPE('drilling-fluid-1'):add_ingredient({type = 'item', name = 'starch', amount = 4})
-RECIPE("drilling-fluid-2"):add_ingredient {type = "item", name = "starch", amount = 4}
-RECIPE("drilling-fluid-3"):add_ingredient {type = "item", name = "starch", amount = 4}
+RECIPE("drilling-fluid-2"):add_ingredient{type = "item", name = "starch", amount = 4}
+RECIPE("drilling-fluid-3"):add_ingredient{type = "item", name = "starch", amount = 4}
 
 --RECIPE('tar-quenching'):remove_unlock('fluid-separation'):add_unlock('nexelit-mk01')
 
@@ -155,15 +155,15 @@ RECIPE("hot-syngas-cooldown"):remove_unlock("coal-processing-3"):add_unlock("oil
 
 RECIPE("py-coal-tile"):remove_unlock("py-asphalt"):add_unlock("py-asphalt-mk02")
 
-table.insert(RECIPE("soot-separation").results--[[@as data.ProductPrototype]], {type = "item", name = "ore-aluminium", amount = 1, independent_probability = 0.1})
-table.insert(RECIPE("soot-separation").results--[[@as data.ProductPrototype]], {type = "item", name = "ore-zinc", amount = 1, independent_probability = 0.1})
-table.insert(RECIPE("soot-separation").results--[[@as data.ProductPrototype]], {type = "item", name = "ore-lead", amount = 1, independent_probability = 0.1})
+table.insert(RECIPE("soot-separation").results --[[@as data.ProductPrototype]], {type = "item", name = "ore-aluminium", amount = 1, independent_probability = 0.1})
+table.insert(RECIPE("soot-separation").results --[[@as data.ProductPrototype]], {type = "item", name = "ore-zinc", amount = 1, independent_probability = 0.1})
+table.insert(RECIPE("soot-separation").results --[[@as data.ProductPrototype]], {type = "item", name = "ore-lead", amount = 1, independent_probability = 0.1})
 
-RECIPE("rail-2"):add_ingredient {type = "item", name = "bolts", amount = 4}
+RECIPE("rail-2"):add_ingredient{type = "item", name = "bolts", amount = 4}
 
 ----EXCLUSIVE RECIPES----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sncr-alloy",
     categories = {"py-rawores-smelter"},
@@ -180,10 +180,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/sncr-alloy.png",
     icon_size = 32,
     subgroup = "py-rawores-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("alloys-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sncr-alloy-2",
     categories = {"py-rawores-smelter"},
@@ -195,16 +195,16 @@ RECIPE {
         {type = "item",  name = "sand-casting",    amount = 4},
     },
     results = {
-        {type = "item", name = "sncr-alloy", amount = 12}
+        {type = "item", name = "sncr-alloy", amount = 12},
     },
     main_product = "sncr-alloy",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/sncr-alloy.png",
     icon_size = 32,
     subgroup = "py-rawores-recipes",
-    order = "j"
+    order = "j",
 }:add_unlock("alloys-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-nickel",
     categories = {"upgrader"},
@@ -221,10 +221,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/ore-nickel.png",
     icon_size = 32,
     subgroup = "py-rawores-nickel",
-    order = "zaa"
+    order = "zaa",
 }:add_unlock("oil-sands"):replace_ingredient("hydrogen", "propene")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-nitrogen",
     categories = {"upgrader"},
@@ -240,10 +240,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/nitrogen.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-to-nickel",
     categories = {"upgrader"},
@@ -260,10 +260,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/ore-nickel.png",
     icon_size = 32,
     subgroup = "py-rawores-nickel",
-    order = "zaa"
+    order = "zaa",
 }:add_unlock("nickel-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-to-hydrogen",
     categories = {"distilator"},
@@ -280,10 +280,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/hydrogen.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 } --:add_unlock("scrude"):add_ingredient({type = "fluid", name = "vacuum", amount = 100})
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-nitrogen-scrude",
     categories = {"desulfurization"},
@@ -301,10 +301,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/nitrogen.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("desulfurization")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-kerosene",
     categories = {"olefin"},
@@ -320,10 +320,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/kerosene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ticl4",
     categories = {"hpf"},
@@ -341,10 +341,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/ticl4.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("alloys-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plastic-bar-02",
     categories = {mods.pyhightech and "fbreactor" or "cracker"},
@@ -366,7 +366,7 @@ else
     RECIPE("plastic-bar-02"):add_unlock("plastics-mk02")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-to-petgas",
     categories = {"reformer"},
@@ -383,10 +383,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/petroleum-gas.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("fuel-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naphtha-to-h2",
     categories = {"cracker"},
@@ -403,10 +403,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/hydrogen.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-xylenol",
     categories = {"cracker"},
@@ -424,10 +424,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/xylenol.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("additives")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-nitrogen",
     categories = {"tholin-plant"},
@@ -441,10 +441,10 @@ RECIPE {
     },
     main_product = "nitrogen",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "b"
+    order = "b",
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-chlorine",
     categories = {"tholin-plant"},
@@ -458,10 +458,10 @@ RECIPE {
     },
     main_product = "chlorine",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "b"
+    order = "b",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-hydrogen",
     categories = {"tholin-plant"},
@@ -475,10 +475,10 @@ RECIPE {
     },
     main_product = "hydrogen",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "b"
+    order = "b",
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-hydrogen",
     categories = {"gas-refinery"},
@@ -494,10 +494,10 @@ RECIPE {
     },
     --main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubbing-purified-syngas",
     categories = {"wet-scrubber"},
@@ -515,23 +515,23 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-syngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
 -- SOOT SEPARATION --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-iron",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "iron-ore", amount = 10, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",      amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",      amount = 1,  independent_probability = 0.3},
     },
     main_product = "iron-ore",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-iron.png",
@@ -540,18 +540,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-copper",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "copper-ore", amount = 8, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",        amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",        amount = 1, independent_probability = 0.3},
     },
     main_product = "copper-ore",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-copper.png",
@@ -560,18 +560,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-aluminium",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "ore-aluminium", amount = 10, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",           amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",           amount = 1,  independent_probability = 0.3},
     },
     main_product = "ore-aluminium",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-aluminium.png",
@@ -580,18 +580,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-zinc",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "ore-zinc", amount = 8, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",      amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",      amount = 1, independent_probability = 0.3},
     },
     main_product = "ore-zinc",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-zinc.png",
@@ -600,18 +600,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-lead",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "ore-lead", amount = 8, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",      amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",      amount = 1, independent_probability = 0.3},
     },
     main_product = "ore-lead",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-lead.png",
@@ -620,18 +620,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-silver",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "silver-plate", amount = 1, independent_probability = 0.3, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",          amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",          amount = 1, independent_probability = 0.3},
     },
     main_product = "silver-plate",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-silver.png",
@@ -640,18 +640,18 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soot-to-gold",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "soot", amount = 10}
+        {type = "item", name = "soot", amount = 10},
     },
     results = {
         {type = "item", name = "gold-plate", amount = 1, independent_probability = 0.5, autotech_is_not_primary_source = true},
-        {type = "item", name = "ash",        amount = 1, independent_probability = 0.3}
+        {type = "item", name = "ash",        amount = 1, independent_probability = 0.3},
     },
     main_product = "gold-plate",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/class-s-gold.png",
@@ -660,7 +660,7 @@ RECIPE {
     order = "b",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-2-diesel",
     categories = {"lor"},
@@ -676,10 +676,10 @@ RECIPE {
     },
     main_product = "diesel",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-2-diesel2",
     categories = {"lor"},
@@ -695,10 +695,10 @@ RECIPE {
     },
     main_product = "diesel",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-2-petgas2",
     categories = {"lor"},
@@ -714,10 +714,10 @@ RECIPE {
     },
     main_product = "petroleum-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-distillate-separation-hydrogen",
     categories = {"gas-refinery"},
@@ -732,10 +732,10 @@ RECIPE {
     },
     main_product = "hydrogen",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-xylenol",
     categories = {"hor"},
@@ -750,10 +750,10 @@ RECIPE {
     },
     main_product = "xylenol",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-kerosene",
     categories = {"hor"},
@@ -768,7 +768,7 @@ RECIPE {
     },
     main_product = "kerosene",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk02")
 
 --[[
@@ -792,9 +792,10 @@ RECIPE {
     subgroup = "py-petroleum-handling-fluids",
     order = "a"
 }:add_unlock("oil-distillation")
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quench-ovengas",
     categories = {"quenching-tower"},
@@ -811,10 +812,10 @@ RECIPE {
     },
     main_product = "syngas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coke-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-outletgas2",
     categories = {"wet-scrubber"},
@@ -831,10 +832,10 @@ RECIPE {
     },
     main_product = "refsyngas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coke-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-outletgas4",
     categories = {"lor"},
@@ -851,10 +852,10 @@ RECIPE {
     },
     main_product = "light-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coke-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "redhot-coke",
     categories = {"bof"},
@@ -862,17 +863,17 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "item",  name = "coal",  amount = 20},
-        {type = "fluid", name = "steam", amount = 200} --pyfe vaccumm
+        {type = "fluid", name = "steam", amount = 200}, --pyfe vaccumm
     },
     results = {
         {type = "item",  name = "redhot-coke",   amount = 5},
-        {type = "fluid", name = "coke-oven-gas", amount = 50, temperature = 500}
+        {type = "fluid", name = "coke-oven-gas", amount = 50, temperature = 500},
     },
     main_product = "redhot-coke",
     subgroup = "py-rawores-coke",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-bolts",
     categories = {"casting"},
@@ -884,14 +885,14 @@ RECIPE {
         {type = "item",  name = "sand-casting", amount = 1},
     },
     results = {
-        {type = "item", name = "bolts", amount = 150}
+        {type = "item", name = "bolts", amount = 150},
     },
     main_product = "bolts",
     subgroup = "py-rawores-iron",
-    order = "azc"
+    order = "azc",
 }:add_unlock("casting-mk02"):replace_ingredient("sand-casting", "mold")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-small-parts",
     categories = {"casting"},
@@ -905,15 +906,15 @@ RECIPE {
         {type = "item",  name = "sand-casting",  amount = 1},
     },
     results = {
-        {type = "item", name = "small-parts-01", amount = 35}
+        {type = "item", name = "small-parts-01", amount = 35},
     },
     main_product = "small-parts-01",
     subgroup = "py-rawores-iron",
-    order = "azd"
+    order = "azd",
 }:add_unlock("casting-mk03"):replace_ingredient("sand-casting", "mold")
 
-RECIPE("casting-niobium-pipe"):add_ingredient {type = "item", name = "rubber", amount = 2}
+RECIPE("casting-niobium-pipe"):add_ingredient{type = "item", name = "rubber", amount = 2}
 
-RECIPE("casting-niobium-pipe-underground"):add_ingredient {type = "item", name = "rubber", amount = 2}
+RECIPE("casting-niobium-pipe-underground"):add_ingredient{type = "item", name = "rubber", amount = 2}
 
 RECIPE("desulfurizator-unit-mk04"):add_unlock("oil-machines-mk04")

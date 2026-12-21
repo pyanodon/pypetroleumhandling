@@ -1,24 +1,24 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crush-oil-sand",
     categories = {"crusher"},
     enabled = false,
     energy_required = 1.5,
     ingredients = {
-        {type = "item", name = "oil-sand", amount = 3}
+        {type = "item", name = "oil-sand", amount = 3},
     },
     results = {
         {type = "item", name = "crushed-oil-sand", amount = 1},
-        {type = "item", name = "stone",            amount = 1, independent_probability = 0.5}
+        {type = "item", name = "stone",            amount = 1, independent_probability = 0.5},
     },
     main_product = "crushed-oil-sand",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/crusher-oil-sand.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-sulfur",
     categories = {"upgrader"},
@@ -35,10 +35,10 @@ RECIPE {
     icon = "__base__/graphics/icons/sulfur.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-heavy-oil",
     categories = {"upgrader"},
@@ -56,10 +56,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/heavy-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-gasification",
     categories = {"cracker"},
@@ -76,11 +76,11 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/dirty-syngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-3")
 
 if mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quenching-dirty-syngas",
         categories = {"quenching-tower"},
@@ -100,10 +100,10 @@ if mods["pyrawores"] then
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/purified-syngas.png",
         icon_size = 32,
         subgroup = "py-petroleum-handling-oil-sand-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("oil-sands")
 else
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quenching-dirty-syngas",
         categories = {"quenching-tower"},
@@ -123,11 +123,11 @@ else
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-syngas.png",
         icon_size = 32,
         subgroup = "py-petroleum-handling-oil-sand-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("coal-processing-3")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hot-syngas-cooldown",
     categories = {"heat-exchanger"},
@@ -143,5 +143,5 @@ RECIPE {
     },
     main_product = "syngas",
     subgroup = "py-petroleum-handling-oil-sand-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-3")

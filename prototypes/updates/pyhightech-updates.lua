@@ -1,6 +1,6 @@
 -- require 'prototypes.buildings.pumpjack-hightech'
 
-TECHNOLOGY("fluid-handling"):set_fields {prerequisites = {}}
+TECHNOLOGY("fluid-handling"):set_fields{prerequisites = {}}
 
 TECHNOLOGY("aerogel"):remove_pack("production-science-pack")
 
@@ -11,67 +11,67 @@ end
 --TECHNOLOGY("light-oil-mk01"):add_pack("logistic-science-pack")
 ----BUILDINDS----
 
-RECIPE("oil-sand-extractor-mk03"):add_ingredient {type = "item", name = "diamagnetic-material", amount = 20}:add_ingredient {type = "item", name = "harmonic-absorber", amount = 15}
-RECIPE("oil-sand-extractor-mk04"):add_ingredient {type = "item", name = "nems", amount = 5}:add_ingredient {type = "item", name = "graphene-roll", amount = 15}:add_ingredient {type = "item", name = "intelligent-unit", amount = 5}
-RECIPE("heavy-oil-refinery-mk03"):add_ingredient {type = "item", name = "heavy-fermion", amount = 20}:add_ingredient {type = "item", name = "diamagnetic-material", amount = 10}:add_ingredient {type = "item", name = "graphene-roll", amount = 15}
-RECIPE("heavy-oil-refinery-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "var-josephson-junction", amount = 10}
-RECIPE("upgrader-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 15}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 20}
-RECIPE("upgrader-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "nv-center", amount = 2}
-RECIPE("reformer-mk03"):add_ingredient {type = "item", name = "phosphate-glass", amount = 50}:add_ingredient {type = "item", name = "biopolymer", amount = 35}:add_ingredient {type = "item", name = "aerogel", amount = 15}
-RECIPE("reformer-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "hyperelastic-material", amount = 4}
-RECIPE("cracker-mk03"):add_ingredient {type = "item", name = "re-magnet", amount = 30}:add_ingredient {type = "item", name = "superconductor", amount = 20}:add_ingredient {type = "item", name = "paramagnetic-material", amount = 15}
-RECIPE("cracker-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "quantum-vortex-storage-system", amount = 2}
-RECIPE("tholin-atm-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 15}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 20}
-RECIPE("tholin-atm-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "quantum-dots", amount = 5}
-RECIPE("oil-derrick-mk03"):add_ingredient {type = "item", name = "phosphate-glass", amount = 15}:add_ingredient {type = "item", name = "heavy-fermion", amount = 10}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 10}
-RECIPE("oil-derrick-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient {type = "item", name = "quantum-vortex-storage-system", amount = 4}
-RECIPE("pumpjack-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 15}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 20}
-RECIPE("pumpjack-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "quantum-dots", amount = 5}
-RECIPE("tholin-plant-mk03"):add_ingredient {type = "item", name = "phosphate-glass", amount = 50}:add_ingredient {type = "item", name = "biopolymer", amount = 35}:add_ingredient {type = "item", name = "aerogel", amount = 15}
-RECIPE("tholin-plant-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "hyperelastic-material", amount = 4}
-RECIPE("lor-mk03"):add_ingredient {type = "item", name = "heavy-fermion", amount = 20}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 20}:add_ingredient {type = "item", name = "graphene-roll", amount = 15}
-RECIPE("lor-mk04"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "harmonic-absorber", amount = 10}
-RECIPE("coalbed-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 40}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient {type = "item", name = "graphene-roll", amount = 10}
-RECIPE("coalbed-mk04"):add_ingredient {type = "item", name = "carbon-aerogel", amount = 10}:add_ingredient {type = "item", name = "harmonic-absorber", amount = 10}
-RECIPE("fracking-rig"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "hyperelastic-material", amount = 20}
+RECIPE("oil-sand-extractor-mk03"):add_ingredient{type = "item", name = "diamagnetic-material", amount = 20}:add_ingredient{type = "item", name = "harmonic-absorber", amount = 15}
+RECIPE("oil-sand-extractor-mk04"):add_ingredient{type = "item", name = "nems", amount = 5}:add_ingredient{type = "item", name = "graphene-roll", amount = 15}:add_ingredient{type = "item", name = "intelligent-unit", amount = 5}
+RECIPE("heavy-oil-refinery-mk03"):add_ingredient{type = "item", name = "heavy-fermion", amount = 20}:add_ingredient{type = "item", name = "diamagnetic-material", amount = 10}:add_ingredient{type = "item", name = "graphene-roll", amount = 15}
+RECIPE("heavy-oil-refinery-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "var-josephson-junction", amount = 10}
+RECIPE("upgrader-mk03"):add_ingredient{type = "item", name = "biopolymer", amount = 15}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 20}
+RECIPE("upgrader-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "nv-center", amount = 2}
+RECIPE("reformer-mk03"):add_ingredient{type = "item", name = "phosphate-glass", amount = 50}:add_ingredient{type = "item", name = "biopolymer", amount = 35}:add_ingredient{type = "item", name = "aerogel", amount = 15}
+RECIPE("reformer-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "hyperelastic-material", amount = 4}
+RECIPE("cracker-mk03"):add_ingredient{type = "item", name = "re-magnet", amount = 30}:add_ingredient{type = "item", name = "superconductor", amount = 20}:add_ingredient{type = "item", name = "paramagnetic-material", amount = 15}
+RECIPE("cracker-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "quantum-vortex-storage-system", amount = 2}
+RECIPE("tholin-atm-mk03"):add_ingredient{type = "item", name = "biopolymer", amount = 15}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 20}
+RECIPE("tholin-atm-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "quantum-dots", amount = 5}
+RECIPE("oil-derrick-mk03"):add_ingredient{type = "item", name = "phosphate-glass", amount = 15}:add_ingredient{type = "item", name = "heavy-fermion", amount = 10}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 10}
+RECIPE("oil-derrick-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient{type = "item", name = "quantum-vortex-storage-system", amount = 4}
+RECIPE("pumpjack-mk03"):add_ingredient{type = "item", name = "biopolymer", amount = 15}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 20}
+RECIPE("pumpjack-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "quantum-dots", amount = 5}
+RECIPE("tholin-plant-mk03"):add_ingredient{type = "item", name = "phosphate-glass", amount = 50}:add_ingredient{type = "item", name = "biopolymer", amount = 35}:add_ingredient{type = "item", name = "aerogel", amount = 15}
+RECIPE("tholin-plant-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "hyperelastic-material", amount = 4}
+RECIPE("lor-mk03"):add_ingredient{type = "item", name = "heavy-fermion", amount = 20}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 20}:add_ingredient{type = "item", name = "graphene-roll", amount = 15}
+RECIPE("lor-mk04"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "harmonic-absorber", amount = 10}
+RECIPE("coalbed-mk03"):add_ingredient{type = "item", name = "biopolymer", amount = 40}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient{type = "item", name = "graphene-roll", amount = 10}
+RECIPE("coalbed-mk04"):add_ingredient{type = "item", name = "carbon-aerogel", amount = 10}:add_ingredient{type = "item", name = "harmonic-absorber", amount = 10}
+RECIPE("fracking-rig"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "hyperelastic-material", amount = 20}
 --RECIPE("retorter"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient({type = "item", name = "heavy-fermion", amount = 20}):add_ingredient({type = "item", name = "carbon-aerogel", amount = 20}):add_ingredient({type = "item", name = "graphene-roll", amount = 15})
-RECIPE("gas-refinery-mk03"):add_ingredient {type = "item", name = "phosphate-glass", amount = 50}:add_ingredient {type = "item", name = "biopolymer", amount = 35}:add_ingredient {type = "item", name = "aerogel", amount = 15}
-RECIPE("gas-refinery-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient {type = "item", name = "hyperelastic-material", amount = 4}
+RECIPE("gas-refinery-mk03"):add_ingredient{type = "item", name = "phosphate-glass", amount = 50}:add_ingredient{type = "item", name = "biopolymer", amount = 35}:add_ingredient{type = "item", name = "aerogel", amount = 15}
+RECIPE("gas-refinery-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient{type = "item", name = "hyperelastic-material", amount = 4}
 --RECIPE("lab-instrument"):add_ingredient({type = "item", name = "plastic-bar", amount = 3})
-RECIPE("guar-gum-plantation-mk03"):add_ingredient {type = "item", name = "biopolymer", amount = 30}:add_ingredient {type = "item", name = "carbon-aerogel", amount = 15}
-RECIPE("guar-gum-plantation-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient {type = "item", name = "superconductor-servomechanims", amount = 10}:add_ingredient {type = "item", name = "quantum-dots", amount = 10}
-RECIPE("oil-boiler-mk03"):add_ingredient {type = "item", name = "graphene-roll", amount = 10}
-RECIPE("oil-boiler-mk04"):add_ingredient {type = "item", name = "ht-pipes", amount = 25}:add_ingredient {type = "item", name = "intelligent-unit", amount = 5}
+RECIPE("guar-gum-plantation-mk03"):add_ingredient{type = "item", name = "biopolymer", amount = 30}:add_ingredient{type = "item", name = "carbon-aerogel", amount = 15}
+RECIPE("guar-gum-plantation-mk04"):replace_ingredient("control-unit", "intelligent-unit"):add_ingredient{type = "item", name = "superconductor-servomechanims", amount = 10}:add_ingredient{type = "item", name = "quantum-dots", amount = 10}
+RECIPE("oil-boiler-mk03"):add_ingredient{type = "item", name = "graphene-roll", amount = 10}
+RECIPE("oil-boiler-mk04"):add_ingredient{type = "item", name = "ht-pipes", amount = 25}:add_ingredient{type = "item", name = "intelligent-unit", amount = 5}
 
-RECIPE("cadaveric-arum-mk01"):add_ingredient {type = "item", name = "small-parts-02", amount = 15}
-RECIPE("electronics-factory-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 15}
-RECIPE("fbreactor-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 15}
-RECIPE("kicalk-plantation"):add_ingredient {type = "item", name = "small-parts-01", amount = 15}
-RECIPE("nano-assembler-mk01"):add_ingredient {type = "item", name = "small-parts-02", amount = 15}
-RECIPE("particle-accelerator-mk01"):add_ingredient {type = "item", name = "small-parts-02", amount = 15}
-RECIPE("pulp-mill-mk01"):add_ingredient {type = "item", name = "small-parts-01", amount = 15}
+RECIPE("cadaveric-arum-mk01"):add_ingredient{type = "item", name = "small-parts-02", amount = 15}
+RECIPE("electronics-factory-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 15}
+RECIPE("fbreactor-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 15}
+RECIPE("kicalk-plantation"):add_ingredient{type = "item", name = "small-parts-01", amount = 15}
+RECIPE("nano-assembler-mk01"):add_ingredient{type = "item", name = "small-parts-02", amount = 15}
+RECIPE("particle-accelerator-mk01"):add_ingredient{type = "item", name = "small-parts-02", amount = 15}
+RECIPE("pulp-mill-mk01"):add_ingredient{type = "item", name = "small-parts-01", amount = 15}
 
-RECIPE("py-construction-robot-mk04"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
-RECIPE("py-logistic-robot-mk04"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
+RECIPE("py-construction-robot-mk04"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
+RECIPE("py-logistic-robot-mk04"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
 RECIPE("benzene-aromatics"):replace_category("distilator", "cracker")
 
 
 
 ----RECIPES----
 
-if RECIPE["scrude-to-crude-oil"] then RECIPE("scrude-to-crude-oil"):add_ingredient {type = "fluid", name = "propene", amount = 50} end
-RECIPE("rubber-03"):add_ingredient {type = "item", name = "phenol", amount = 4}
+if RECIPE["scrude-to-crude-oil"] then RECIPE("scrude-to-crude-oil"):add_ingredient{type = "fluid", name = "propene", amount = 50} end
+RECIPE("rubber-03"):add_ingredient{type = "item", name = "phenol", amount = 4}
 RECIPE("styrene"):replace_ingredient("syngas", "benzene"):replace_ingredient("aromatics", "ethylene"):replace_category("upgrader", "fbreactor")
 RECIPE("chloroethanol"):replace_ingredient("methanol", "ethylene"):remove_unlock("petroleum-gas-mk02"):add_unlock("ethylene")
 --RECIPE("pure-natural-gas"):replace_ingredient("active-carbon", "colloidal-silica")
-RECIPE("drilling-fluid-3"):add_ingredient {type = "item", name = "collagen", amount = 2}
-RECIPE("small-parts-02"):add_ingredient {type = "item", name = "nylon", amount = 1}
-RECIPE("ht-pipes"):add_ingredient {type = "item", name = "rubber", amount = 4}
-RECIPE("ht-locomotive"):add_ingredient {type = "item", name = "small-parts-02", amount = 80}
-RECIPE("ht-generic-wagon"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-RECIPE("ht-generic-fluid-wagon"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
-RECIPE("drilling-fluid-0"):add_ingredient {type = "item", name = "clay", amount = 5}
-RECIPE("ethylene-chlorohydrin"):add_ingredient {type = "fluid", name = "ethylene", amount = 50}:remove_unlock("petroleum-gas-mk02"):add_unlock("ethylene")
+RECIPE("drilling-fluid-3"):add_ingredient{type = "item", name = "collagen", amount = 2}
+RECIPE("small-parts-02"):add_ingredient{type = "item", name = "nylon", amount = 1}
+RECIPE("ht-pipes"):add_ingredient{type = "item", name = "rubber", amount = 4}
+RECIPE("ht-locomotive"):add_ingredient{type = "item", name = "small-parts-02", amount = 80}
+RECIPE("ht-generic-wagon"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+RECIPE("ht-generic-fluid-wagon"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
+RECIPE("drilling-fluid-0"):add_ingredient{type = "item", name = "clay", amount = 5}
+RECIPE("ethylene-chlorohydrin"):add_ingredient{type = "fluid", name = "ethylene", amount = 50}:remove_unlock("petroleum-gas-mk02"):add_unlock("ethylene")
 RECIPE("ethylene-glycol"):remove_unlock("petroleum-gas-mk02"):add_unlock("ethylene")
 
 RECIPE("compressor-mk01"):remove_unlock("semiconductor-doping-mk02")
@@ -83,7 +83,7 @@ end
 
 ----EXCLUSIVE RECIPES----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-ammonia-scrude",
     categories = {"desulfurization"},
@@ -101,10 +101,10 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/ammonia.png",
     icon_size = 32,
     subgroup = "py-hightech-fluids",
-    order = "a1"
+    order = "a1",
 }:add_unlock("desulfurization")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rubber-04",
     categories = {"upgrader"},
@@ -123,10 +123,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/rubber.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("advanced-circuit")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-benzene",
     categories = {"cracker"},
@@ -144,10 +144,10 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/benzene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-ethylene",
     categories = {"cracker"},
@@ -165,10 +165,10 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/ethylene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("ethylene")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-methane",
     categories = {"cracker"},
@@ -186,10 +186,10 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/methane.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-cyanic-acid",
     categories = {"tholin-plant"},
@@ -203,10 +203,10 @@ RECIPE {
     },
     main_product = "cyanic-acid",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-ethylene",
     categories = {"tholin-plant"},
@@ -220,10 +220,10 @@ RECIPE {
     },
     main_product = "ethylene",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-benzene",
     categories = {"tholin-plant"},
@@ -237,10 +237,10 @@ RECIPE {
     },
     main_product = "benzene",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-ammonia",
     categories = {"tholin-plant"},
@@ -254,10 +254,10 @@ RECIPE {
     },
     main_product = "ammonia",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-methane",
     categories = {"tholin-plant"},
@@ -271,10 +271,10 @@ RECIPE {
     },
     main_product = "methane",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-acetone",
     categories = {"tholin-plant"},
@@ -288,10 +288,10 @@ RECIPE {
     },
     main_product = "acetone",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "d"
+    order = "d",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-methanal",
     categories = {"tholin-plant"},
@@ -305,10 +305,10 @@ RECIPE {
     },
     main_product = "methanal",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "d"
+    order = "d",
 }:add_unlock("tholin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-propene",
     categories = {"tholin-plant"},
@@ -322,7 +322,7 @@ RECIPE {
     },
     main_product = "propene",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "d"
+    order = "d",
 }:add_unlock("tholin-mk03")
 
 --[[
@@ -344,9 +344,10 @@ RECIPE {
     subgroup = "py-petroleum-handling-recipes",
     order = "a"
 }:add_unlock("light-oil-mk02")
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-methane-from-coalbed",
     categories = {"coalbed"},
@@ -365,10 +366,10 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/methane.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk02"):replace_ingredient("steam", "pressured-water")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-methane-from-coalbed-2",
     categories = {"coalbed"},
@@ -388,7 +389,7 @@ RECIPE {
     icon = "__pyhightechgraphics__/graphics/icons/methane.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk02"):replace_ingredient("steam", "pressured-water")
 
 --[[
@@ -409,9 +410,10 @@ RECIPE {
     subgroup = "py-petroleum-handling-fluids",
     order = "a"
 }:add_unlock("petroleum-gas-mk03")
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-04",
     categories = {"guar"},
@@ -429,10 +431,10 @@ RECIPE {
     },
     main_product = "guar",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-05",
     categories = {"guar"},
@@ -450,10 +452,10 @@ RECIPE {
     },
     main_product = "guar",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("fertilizer")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naphtha-2-tall-oil",
     categories = {"lor"},
@@ -466,10 +468,10 @@ RECIPE {
     },
     main_product = "tall-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-cumene",
     categories = {"lor"},
@@ -483,10 +485,10 @@ RECIPE {
     },
     main_product = "cumene",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("nexelit-plate", "ticl4")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-distillate-to-benzene",
     categories = {"lor"},
@@ -500,14 +502,14 @@ RECIPE {
     },
     main_product = "benzene",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
 
 if mods["pyfusionenergy"] then
     RECIPE("extract-ammonia-scrude"):replace_ingredient("nichrome", "molybdenum-plate")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "methane-to-methanol7",
         categories = {"methanol"},
@@ -522,10 +524,10 @@ if mods["pyfusionenergy"] then
             {type = "fluid", name = "methanol", amount = 200},
         },
         subgroup = "py-petroleum-handling-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("methanol-processing-2")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "methane-to-methanol8",
         categories = {"methanol"},
@@ -541,11 +543,11 @@ if mods["pyfusionenergy"] then
             {type = "fluid", name = "methanol", amount = 400},
         },
         subgroup = "py-petroleum-handling-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("methanol-processing-2")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol5",
     categories = {"methanol"},
@@ -560,10 +562,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 150},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("methanol-processing-1"):replace_ingredient("nichrome", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol6",
     categories = {"methanol"},
@@ -578,10 +580,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 300},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
-}:add_unlock("methanol-processing-1"):add_ingredient {type = "item", name = "ticl4", amount = 2}
+    order = "a",
+}:add_unlock("methanol-processing-1"):add_ingredient{type = "item", name = "ticl4", amount = 2}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-to-methane",
     categories = {"carbonfilter"},
@@ -595,5 +597,5 @@ RECIPE {
         {type = "fluid", name = "methane", amount = 400},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02"):replace_ingredient("chromium", "sncr-alloy")

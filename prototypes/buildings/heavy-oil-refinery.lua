@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-refinery-mk01",
     energy_required = 2,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 30},
     },
     results = {
-        {type = "item", name = "heavy-oil-refinery-mk01", amount = 1}
-    }
+        {type = "item", name = "heavy-oil-refinery-mk01", amount = 1},
+    },
 }:add_unlock("oil-machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-refinery-mk02",
     energy_required = 2,
@@ -31,11 +31,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",           amount = 10},
     },
     results = {
-        {type = "item", name = "heavy-oil-refinery-mk02", amount = 1}
-    }
+        {type = "item", name = "heavy-oil-refinery-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-refinery-mk03",
     energy_required = 2,
@@ -49,11 +49,11 @@ RECIPE {
         {type = "item", name = "engine-unit",             amount = 10},
     },
     results = {
-        {type = "item", name = "heavy-oil-refinery-mk03", amount = 1}
-    }
+        {type = "item", name = "heavy-oil-refinery-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-refinery-mk04",
     energy_required = 2,
@@ -64,8 +64,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",              amount = 20},
     },
     results = {
-        {type = "item", name = "heavy-oil-refinery-mk04", amount = 1}
-    }
+        {type = "item", name = "heavy-oil-refinery-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 for i = 1, 4 do
@@ -73,7 +73,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/hor-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -82,10 +82,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -106,7 +106,7 @@ for i = 1, 4 do
         energy_source = {
             type = "electric",
             usage_priority = "secondary-input",
-            emissions_per_minute = {pollution = 50}
+            emissions_per_minute = {pollution = 50},
         },
         energy_usage = (300 + (200 * i)) .. "kW",
         tall = true,
@@ -125,8 +125,8 @@ for i = 1, 4 do
                         width = 224,
                         height = 224,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(0, 62.5),
@@ -142,8 +142,8 @@ for i = 1, 4 do
                         height = 224,
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(0, -177.5),
@@ -158,8 +158,8 @@ for i = 1, 4 do
                         width = 224,
                         height = 256,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(0, -177.5),
@@ -175,9 +175,9 @@ for i = 1, 4 do
                         height = 256,
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
-                    }
-                }
+                        tint = py.tints[i],
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -186,7 +186,7 @@ for i = 1, 4 do
                         width = 448,
                         height = 551,
                         frame_count = 1,
-                        shift = util.by_pixel(16, -62)
+                        shift = util.by_pixel(16, -62),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/heavy-oil-refinery-mk01/off-mask.png",
@@ -194,10 +194,10 @@ for i = 1, 4 do
                         height = 551,
                         frame_count = 1,
                         shift = util.by_pixel(16, -62),
-                        tint = py.tints[i]
-                    }
-                }
-            }
+                        tint = py.tints[i],
+                    },
+                },
+            },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
         fluid_boxes = { -- 1
@@ -206,34 +206,34 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-6.0, 0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-6.0, 0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {6.0, 0}, direction = defines.direction.east}}
-            }
+                pipe_connections = {{flow_direction = "output", position = {6.0, 0}, direction = defines.direction.east}},
+            },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/hor.ogg", volume = 1.7},
-            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/hor.ogg", volume = 0.3}
-        }
+            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/hor.ogg", volume = 0.3},
+        },
     }
 end

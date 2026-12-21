@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "frack-saline-water",
     categories = {"fracking"},
@@ -17,10 +17,10 @@ RECIPE {
     },
     main_product = "water-saline",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("fracking")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "frack-tar",
     categories = {"fracking"},
@@ -39,10 +39,10 @@ RECIPE {
     },
     main_product = "tar",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("fracking")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "frack-oil",
     categories = {"fracking"},
@@ -61,10 +61,10 @@ RECIPE {
     },
     main_product = "crude-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("fracking")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "frack-natural-gas",
     categories = {"fracking"},
@@ -83,5 +83,5 @@ RECIPE {
     },
     main_product = "natural-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("fracking")

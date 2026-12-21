@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethylene-chlorohydrin",
     categories = {mods.pyhightech and "fbreactor" or "mixer"},
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "carbon-dioxide", amount = 100},
         {type = "fluid", name = "water",          amount = 300},
-        {type = "item",  name = "copper-plate",   amount = 3}
+        {type = "item",  name = "copper-plate",   amount = 3},
     },
     results = {
         {type = "fluid", name = "ethylene-chlorohydrin", amount = 100},
     },
     main_product = "ethylene-chlorohydrin",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ethylene-chlorohydrin",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/ethylene-chlorohydrin.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

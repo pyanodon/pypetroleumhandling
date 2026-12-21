@@ -31,7 +31,7 @@ local function pipe_picture()
             height = 128,
             scale = 0.5,
             shift = {-1, 0},
-        }
+        },
     }
 end
 
@@ -39,7 +39,7 @@ local function pipe_cover()
     return table.deepcopy(data.raw["pipe-to-ground"]["niobium-pipe-to-ground"].fluid_box.pipe_covers)
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-derrick-mk01",
     energy_required = 15,
@@ -52,11 +52,11 @@ RECIPE {
         {type = "item", name = "pipe",               amount = 10},
     },
     results = {
-        {type = "item", name = "oil-derrick-mk01", amount = 1}
-    }
+        {type = "item", name = "oil-derrick-mk01", amount = 1},
+    },
 }:add_unlock("drilling-fluid-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-derrick-mk02",
     energy_required = 15,
@@ -72,11 +72,11 @@ RECIPE {
         {type = "item", name = "pipe",                                               amount = 30},
     },
     results = {
-        {type = "item", name = "oil-derrick-mk02", amount = 1}
-    }
+        {type = "item", name = "oil-derrick-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-derrick-mk03",
     energy_required = 15,
@@ -91,11 +91,11 @@ RECIPE {
         {type = "item", name = "pipe",                                               amount = 20},
     },
     results = {
-        {type = "item", name = "oil-derrick-mk03", amount = 1}
-    }
+        {type = "item", name = "oil-derrick-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-derrick-mk04",
     energy_required = 15,
@@ -105,9 +105,9 @@ RECIPE {
         {type = "item", name = "distilator",            amount = 1},
         {type = "item", name = "nbfe-alloy",            amount = 50},
         {type = "item", name = "low-density-structure", amount = 30},
-        {type = "item", name = "pipe",                  amount = 20}
+        {type = "item", name = "pipe",                  amount = 20},
     },
-    results = {{type = "item", name = "oil-derrick-mk04", amount = 1}}
+    results = {{type = "item", name = "oil-derrick-mk04", amount = 1}},
 }:add_unlock("oil-machines-mk04")
 
 local collision_boxes_per_tier = {
@@ -136,7 +136,7 @@ local graphic_sets_per_tier = {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(5, -10),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk01/piston.png",
@@ -146,7 +146,7 @@ local graphic_sets_per_tier = {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(0, -4),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk01/gush.png",
@@ -156,7 +156,7 @@ local graphic_sets_per_tier = {
                     height = 96,
                     animation_speed = 0.3,
                     shift = util.by_pixel(0, -97),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
             },
         },
@@ -171,7 +171,7 @@ local graphic_sets_per_tier = {
                     line_length = 9,
                     frame_count = 25,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -103)
+                    shift = util.by_pixel(0, -103),
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk02/shadow.png",
@@ -181,7 +181,7 @@ local graphic_sets_per_tier = {
                     frame_count = 25,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(48, 0)
+                    shift = util.by_pixel(48, 0),
                 },
             },
         },
@@ -196,7 +196,7 @@ local graphic_sets_per_tier = {
                     line_length = 7,
                     frame_count = 49,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, 0)
+                    shift = util.by_pixel(0, 0),
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk03/top.png",
@@ -205,7 +205,7 @@ local graphic_sets_per_tier = {
                     line_length = 7,
                     frame_count = 49,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -288)
+                    shift = util.by_pixel(0, -288),
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk03/sh-left.png",
@@ -215,7 +215,7 @@ local graphic_sets_per_tier = {
                     frame_count = 49,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-64, 0)
+                    shift = util.by_pixel(-64, 0),
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk03/sh-right.png",
@@ -225,7 +225,7 @@ local graphic_sets_per_tier = {
                     frame_count = 49,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(112, 0)
+                    shift = util.by_pixel(112, 0),
                 },
             },
         },
@@ -240,7 +240,7 @@ local graphic_sets_per_tier = {
                     height = 437,
                     frame_count = 1,
                     repeat_count = 80,
-                    shift = util.by_pixel(16, -43)
+                    shift = util.by_pixel(16, -43),
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-derrick-mk04/fluid.png",
@@ -250,7 +250,7 @@ local graphic_sets_per_tier = {
                     frame_count = 80,
                     animation_speed = 0.15,
                     shift = util.by_pixel(-29, 29),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
             },
         },
@@ -289,7 +289,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/oil-derrick-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -298,10 +298,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -322,7 +322,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 20 * i
+                pollution = 20 * i,
             },
         },
         output_fluid_box = {
@@ -337,7 +337,7 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 12,
-            height = 12
+            height = 12,
         },
         circuit_connector = circuit_connector_definitions["oil-derrick-mk01"],
         circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -351,7 +351,7 @@ for i = 1, 4 do
         },
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name .. "-base",
         icon = icon,
@@ -382,7 +382,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_cover(),
                 volume = 100,
                 render_layer = "lower-object",
-                pipe_connections = {{flow_direction = "input", position = {1 + i, 1 + i}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {1 + i, 1 + i}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
@@ -390,7 +390,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_cover(),
                 volume = 100,
                 render_layer = "lower-object",
-                pipe_connections = {{flow_direction = "input", position = {1 + i, -(1 + i)}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {1 + i, -(1 + i)}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
@@ -398,7 +398,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_cover(),
                 volume = 100,
                 render_layer = "lower-object",
-                pipe_connections = {{flow_direction = "input", position = {-(1 + i), -(1 + i)}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-(1 + i), -(1 + i)}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
@@ -406,11 +406,11 @@ for i = 1, 4 do
                 pipe_covers = pipe_cover(),
                 volume = 100,
                 render_layer = "lower-object",
-                pipe_connections = {{flow_direction = "input", position = {-(1 + i), 1 + i}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-(1 + i), 1 + i}, direction = defines.direction.west}},
             },
         },
         selectable_in_game = false,
         localised_name = {"entity-name." .. name},
-        localised_description = {"entity-description." .. name}
+        localised_description = {"entity-description." .. name},
     }
 end
