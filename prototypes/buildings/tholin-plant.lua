@@ -125,7 +125,8 @@ for i = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 347,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -140,6 +141,7 @@ for i = 1, 4 do
                         width = 96,
                         height = 347,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 },
@@ -154,7 +156,8 @@ for i = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 347,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -169,6 +172,7 @@ for i = 1, 4 do
                         width = 96,
                         height = 347,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 },
@@ -183,7 +187,8 @@ for i = 1, 4 do
                         line_length = 20,
                         width = 32,
                         height = 347,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -198,6 +203,7 @@ for i = 1, 4 do
                         width = 32,
                         height = 347,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 },

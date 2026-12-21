@@ -38,6 +38,7 @@ ENTITY {
     corpse = "boiler-remnants",
     impact_category = "metal-large",
     mode = "output-to-separate-pipe",
+    fast_replaceable_group = "oil-boiler",
     resistances = {
         {
             type = "fire",
@@ -123,7 +124,7 @@ ENTITY {
         north = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk01.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -131,7 +132,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -140,6 +141,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -154,7 +156,7 @@ ENTITY {
         east = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk01.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -162,7 +164,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -171,6 +173,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -185,7 +188,7 @@ ENTITY {
         south = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk01.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -193,7 +196,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -202,6 +205,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
@@ -216,7 +220,7 @@ ENTITY {
         west = {
             structure = {
                 layers = {{
-                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/off.png",
+                    filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/off-mk01.png",
                     priority = "extra-high",
                     width = 196,
                     height = 320,
@@ -224,7 +228,7 @@ ENTITY {
                 }},
             },
             fire = {
-                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner-mk01/anim.png",
+                filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-burner/anim.png",
                 priority = "extra-high",
                 draw_as_glow = true,
                 frame_count = 80,
@@ -233,6 +237,7 @@ ENTITY {
                 height = 128,
                 animation_speed = 0.4,
                 shift = util.by_pixel(-1, -176),
+                allow_reducing_frames = true
             },
             fire_glow = {
                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/py-converter-valve.png",
