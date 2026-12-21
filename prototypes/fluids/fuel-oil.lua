@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-to-fuel-oil",
     categories = {"distilator"},
@@ -14,10 +14,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/fuel-oil.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 } --:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-to-fuel-oil",
     categories = {"distilator"},
@@ -33,10 +33,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/fuel-oil.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 } --:add_unlock("energy-1")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "fuel-oil",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/fuel-oil.png",
@@ -47,5 +47,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "light-oil-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk01.png",
@@ -8,8 +8,8 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "lor-mk01"
-        }
+            recipe = "lor-mk01",
+        },
     },
     unit = {
         count = 200,
@@ -17,11 +17,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "light-oil-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk02.png",
@@ -35,11 +35,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "light-oil-mk03",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/light-oil-processing-mk03.png",
@@ -52,8 +52,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

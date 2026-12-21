@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reformer-mk01",
     energy_required = 2,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 10},
     },
     results = {
-        {type = "item", name = "reformer-mk01", amount = 1}
-    }
+        {type = "item", name = "reformer-mk01", amount = 1},
+    },
 }:add_unlock("oil-machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reformer-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",    amount = 10},
     },
     results = {
-        {type = "item", name = "reformer-mk02", amount = 1}
-    }
+        {type = "item", name = "reformer-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reformer-mk03",
     energy_required = 2,
@@ -48,11 +48,11 @@ RECIPE {
         {type = "item", name = "engine-unit",          amount = 10},
     },
     results = {
-        {type = "item", name = "reformer-mk03", amount = 1}
-    }
+        {type = "item", name = "reformer-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reformer-mk04",
     energy_required = 2,
@@ -63,8 +63,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "reformer-mk04", amount = 1}
-    }
+        {type = "item", name = "reformer-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 for i = 1, 4 do
@@ -72,7 +72,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/reformer-mk0" .. i .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -81,10 +81,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -106,7 +106,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 50 * i
+                pollution = 50 * i,
             },
         },
         energy_usage = (2.5 * i) .. "MW",
@@ -116,43 +116,43 @@ for i = 1, 4 do
             {
                 production_type = "input",
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, 6.0}, direction = defines.direction.south}},
             },
 
             {
                 production_type = "output",
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-6.0, 2.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-6.0, 2.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-6.0, -2.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-6.0, -2.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {6.0, 2.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {6.0, 2.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {6.0, -2.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {6.0, -2.0}, direction = defines.direction.east}},
             },
         },
         tall = true,
@@ -174,7 +174,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(-176, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i2-mask.png",
@@ -183,7 +183,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(-112, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i3-mask.png",
@@ -192,7 +192,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(-48, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i4-mask.png",
@@ -201,7 +201,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(16, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i5-mask.png",
@@ -210,7 +210,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(80, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i6.png",
@@ -218,7 +218,7 @@ for i = 1, 4 do
                         height = 769,
                         frame_count = 1,
                         line_length = 1,
-                        shift = util.by_pixel(144, -176)
+                        shift = util.by_pixel(144, -176),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i6-mask.png",
@@ -227,7 +227,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(144, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i7.png",
@@ -235,7 +235,7 @@ for i = 1, 4 do
                         height = 769,
                         frame_count = 1,
                         line_length = 1,
-                        shift = util.by_pixel(208, -176)
+                        shift = util.by_pixel(208, -176),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i7-mask.png",
@@ -244,7 +244,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(208, -176),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/sh.png",
@@ -253,7 +253,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(272 - 32, -176)
+                        shift = util.by_pixel(272 - 32, -176),
                     },
                 },
             },
@@ -271,7 +271,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-176, -176),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i1-mask.png",
@@ -282,7 +282,7 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-176, -176),
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i2.png",
@@ -292,7 +292,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-112, -176),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i2-mask.png",
@@ -303,7 +303,7 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-112, -176),
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i3.png",
@@ -313,7 +313,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-48, -176),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i3-mask.png",
@@ -324,7 +324,7 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(-48, -176),
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i4.png",
@@ -334,7 +334,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(16, -176),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i4-mask.png",
@@ -345,7 +345,7 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(16, -176),
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i5.png",
@@ -355,7 +355,7 @@ for i = 1, 4 do
                                 line_length = 25,
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(80, -176),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pypetroleumhandlinggraphics__/graphics/entity/reformer-mk01/i5-mask.png",
@@ -366,17 +366,17 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 shift = util.by_pixel(80, -176),
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
-                        }
+                        },
                     },
-                }
-            }
+                },
+            },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/reformer.ogg", volume = 1.4},
             idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/reformer.ogg", volume = 0.3},
-        }
+        },
     }
 end

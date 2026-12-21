@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-plant-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 20},
     },
     results = {
-        {type = "item", name = "tholin-plant-mk01", amount = 1}
-    }
+        {type = "item", name = "tholin-plant-mk01", amount = 1},
+    },
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-plant-mk02",
     energy_required = 2,
@@ -31,11 +31,11 @@ RECIPE {
         {type = "item", name = "small-parts-02",    amount = 30},
     },
     results = {
-        {type = "item", name = "tholin-plant-mk02", amount = 1}
-    }
+        {type = "item", name = "tholin-plant-mk02", amount = 1},
+    },
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-plant-mk03",
     energy_required = 2,
@@ -49,11 +49,11 @@ RECIPE {
         {type = "item", name = "small-parts-03",       amount = 40},
     },
     results = {
-        {type = "item", name = "tholin-plant-mk03", amount = 1}
-    }
+        {type = "item", name = "tholin-plant-mk03", amount = 1},
+    },
 }:add_unlock("tholin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-plant-mk04",
     energy_required = 2,
@@ -64,8 +64,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 5},
     },
     results = {
-        {type = "item", name = "tholin-plant-mk04", amount = 1}
-    }
+        {type = "item", name = "tholin-plant-mk04", amount = 1},
+    },
 }:add_unlock("tholin-mk04")
 
 local usage_table = {700, 900, 1200, 1400}
@@ -75,7 +75,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/tholin-plant-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -84,10 +84,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -126,8 +126,8 @@ for i = 1, 4 do
                         width = 96,
                         height = 347,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-64, -60),
@@ -142,8 +142,8 @@ for i = 1, 4 do
                         height = 347,
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(32, -60),
@@ -157,8 +157,8 @@ for i = 1, 4 do
                         width = 96,
                         height = 347,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(32, -60),
@@ -173,8 +173,8 @@ for i = 1, 4 do
                         height = 347,
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(96, -60),
@@ -188,8 +188,8 @@ for i = 1, 4 do
                         width = 32,
                         height = 347,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(96, -60),
@@ -204,8 +204,8 @@ for i = 1, 4 do
                         height = 347,
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
             },
             animation = {
@@ -215,7 +215,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 347,
                         frame_count = 1,
-                        shift = util.by_pixel(0, -60)
+                        shift = util.by_pixel(0, -60),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-plant-mk01/tholin-plant-mk01-off-mask.png",
@@ -223,9 +223,9 @@ for i = 1, 4 do
                         height = 347,
                         frame_count = 1,
                         shift = util.by_pixel(0, -60),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -236,28 +236,28 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal-large",
@@ -266,6 +266,6 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/tholin-plant.ogg", volume = 1.2},
             idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/tholin-plant.ogg", volume = 0.3},
-        }
+        },
     }
 end

@@ -1,6 +1,6 @@
 --coke oven gas
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warm-stone-brick-1",
     categories = {"rhe"},
@@ -24,10 +24,10 @@ RECIPE {
 data.raw.recipe["coke-coal"].results =
 {
     {type = "item",  name = "coke",          amount = 4},
-    {type = "fluid", name = "coke-oven-gas", amount = 20, temperature = 250}
+    {type = "fluid", name = "coke-oven-gas", amount = 20, temperature = 250},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warmer-stone-brick-1",
     categories = {"rhe"},
@@ -49,7 +49,7 @@ RECIPE {
 }:add_unlock("hot-air-mk02")
 
 --outlet gas 04
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warm-stone-brick-2",
     categories = {"rhe"},
@@ -70,7 +70,7 @@ RECIPE {
     --icon_size = 32,
 }:add_unlock("hot-air-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warmer-stone-brick-2",
     categories = {"rhe"},
@@ -91,7 +91,7 @@ RECIPE {
     --icon_size = 32,
 }:add_unlock("hot-air-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hot-stone-brick",
     categories = {"rhe"},
@@ -112,7 +112,7 @@ RECIPE {
     icon_size = 32,
 }:add_unlock("hot-air-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warm-air-1",
     categories = {"rhe"},
@@ -131,10 +131,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "a2"
+    order = "a2",
 }:add_unlock("hot-air-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "warmer-air-2",
     categories = {"rhe"},
@@ -153,10 +153,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "a3"
+    order = "a3",
 }:add_unlock("hot-air-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hot-air-3",
     categories = {"rhe"},
@@ -175,12 +175,12 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "a4"
+    order = "a4",
 }:add_unlock("hot-air-mk03")
 
 --reheating hot air gasses with combustion mixture
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reheat-coke-gas",
     categories = {"heat-exchanger"},
@@ -188,7 +188,7 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "coke-oven-gas",       amount = 100, maximum_temperature = 100, ignored_by_stats = 95},
-        {type = "fluid", name = "combustion-mixture1", amount = 50,  minimum_temperature = 500}
+        {type = "fluid", name = "combustion-mixture1", amount = 50,  minimum_temperature = 500},
     },
     results = {
         {type = "fluid", name = "coke-oven-gas", amount = 95, temperature = 500, ignored_by_stats = 95, ignored_by_productivity = 95, autotech_is_not_primary_source = true},
@@ -197,10 +197,10 @@ RECIPE {
     --icon = "__pyfusionenergygraphics__/graphics/icons/steam-exchange.png",
     --icon_size = 32,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "c1"
+    order = "c1",
 }:add_unlock("hot-air-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reheat-outlet-gas-1",
     categories = {"heat-exchanger"},
@@ -208,7 +208,7 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "outlet-gas-04",       amount = 100, maximum_temperature = 250, ignored_by_stats = 95},
-        {type = "fluid", name = "combustion-mixture1", amount = 75,  minimum_temperature = 750}
+        {type = "fluid", name = "combustion-mixture1", amount = 75,  minimum_temperature = 750},
     },
     results = {
         {type = "fluid", name = "outlet-gas-04", amount = 95, temperature = 750, ignored_by_stats = 95, ignored_by_productivity = 95, autotech_is_not_primary_source = true},
@@ -217,10 +217,10 @@ RECIPE {
     --icon = "__pyfusionenergygraphics__/graphics/icons/steam-exchange.png",
     --icon_size = 32,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "c2"
+    order = "c2",
 }:add_unlock("hot-air-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reheat-outlet-gas-2",
     categories = {"heat-exchanger"},
@@ -228,7 +228,7 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "outlet-gas-04",       amount = 100, maximum_temperature = 500, ignored_by_stats = 95},
-        {type = "fluid", name = "combustion-mixture1", amount = 100, minimum_temperature = 1000}
+        {type = "fluid", name = "combustion-mixture1", amount = 100, minimum_temperature = 1000},
     },
     results = {
         {type = "fluid", name = "outlet-gas-04", amount = 95, temperature = 1000, ignored_by_stats = 95, ignored_by_productivity = 95, autotech_is_not_primary_source = true},
@@ -237,5 +237,5 @@ RECIPE {
     --icon = "__pyfusionenergygraphics__/graphics/icons/steam-exchange.png",
     --icon_size = 32,
     subgroup = "py-petroleum-handling-hot-air",
-    order = "c3"
+    order = "c3",
 }:add_unlock("hot-air-mk03")

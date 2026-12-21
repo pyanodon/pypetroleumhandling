@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-co2",
     categories = {"tholin-plant"},
@@ -12,10 +12,10 @@ RECIPE {
     },
     main_product = "carbon-dioxide",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-syngas",
     categories = {"tholin-plant"},
@@ -29,10 +29,10 @@ RECIPE {
     },
     main_product = "syngas",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-acetylene",
     categories = {"tholin-plant"},
@@ -46,10 +46,10 @@ RECIPE {
     },
     main_product = "acetylene",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-acidgas",
     categories = {"tholin-plant"},
@@ -63,10 +63,10 @@ RECIPE {
     },
     main_product = "acidgas",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "c"
+    order = "c",
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-methanol",
     categories = {"tholin-plant"},
@@ -80,10 +80,10 @@ RECIPE {
     },
     main_product = "methanol",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "d"
+    order = "d",
 }:add_unlock("tholin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-refsyngas",
     categories = {"tholin-plant"},
@@ -97,10 +97,10 @@ RECIPE {
     },
     main_product = "refsyngas",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "d"
+    order = "d",
 }:add_unlock("tholin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-glycerol",
     categories = {"tholin-plant"},
@@ -114,10 +114,10 @@ RECIPE {
     },
     main_product = "glycerol",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "e"
+    order = "e",
 }:add_unlock("tholin-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-olefins",
     categories = {"tholin-plant"},
@@ -131,12 +131,12 @@ RECIPE {
     },
     main_product = "olefin",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "e"
+    order = "e",
 }:add_unlock("tholin-mk04")
 
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-deuterium",
     categories = {"tholin-plant"},
@@ -150,10 +150,10 @@ RECIPE {
     },
     main_product = "deuterium",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "e"
+    order = "e",
 }:add_unlock("tholin-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-helium3",
     categories = {"tholin-plant"},
@@ -167,10 +167,10 @@ RECIPE {
     },
     main_product = "helium3",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "e"
+    order = "e",
 }:add_unlock("tholin-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-to-tritium",
     categories = {"tholin-plant"},
@@ -184,5 +184,5 @@ RECIPE {
     },
     main_product = "tritium",
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "e"
+    order = "e",
 }:add_unlock("tholin-mk04")

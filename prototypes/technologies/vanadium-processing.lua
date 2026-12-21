@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vanadium-processing-2",
     icon = "__pyfusionenergygraphics__/graphics/technology/vanadium-processing.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

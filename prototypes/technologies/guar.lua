@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "guar",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/guar.png",
@@ -12,6 +12,6 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

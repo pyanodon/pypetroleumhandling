@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-01",
     categories = {"pumpjack"},
@@ -13,10 +13,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-02",
     categories = {"pumpjack"},
@@ -32,10 +32,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-03",
     categories = {"pumpjack"},
@@ -51,10 +51,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-04",
     categories = {"pumpjack"},
@@ -70,10 +70,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-01",
     categories = {"pumpjack"},
@@ -88,10 +88,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-02",
     categories = {"pumpjack"},
@@ -107,10 +107,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-03",
     categories = {"pumpjack"},
@@ -126,10 +126,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-04",
     categories = {"pumpjack"},
@@ -145,10 +145,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-01",
     categories = {"pumpjack"},
@@ -163,10 +163,10 @@ RECIPE {
     },
     main_product = "raw-gas",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-02",
     categories = {"pumpjack"},
@@ -182,10 +182,10 @@ RECIPE {
     },
     main_product = "raw-gas",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-03",
     categories = {"pumpjack"},
@@ -201,10 +201,10 @@ RECIPE {
     },
     main_product = "raw-gas",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-04",
     categories = {"pumpjack"},
@@ -220,10 +220,10 @@ RECIPE {
     },
     main_product = "raw-gas",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "water-saline-pumpjack",
     categories = {"pumpjack"},
@@ -238,10 +238,10 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("drilling-fluid-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "water-free",
     categories = {"pumpjack"},
@@ -255,5 +255,5 @@ RECIPE {
     },
     --main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "w"
+    order = "w",
 }:add_unlock("drilling-fluid-mk01")

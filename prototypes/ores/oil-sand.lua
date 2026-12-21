@@ -3,12 +3,12 @@ local resource_autoplace = require "resource-autoplace"
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["oil-sand"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["oil-sand"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "oil-sand",
     richness = true,
-    order = "p-oil"
+    order = "p-oil",
 }}
 
 -- data:extend{{
@@ -16,7 +16,7 @@ data:extend {{
 --     name = "oil-sand"
 -- }}
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "oil-sand",
     category = "oil-sand",
@@ -29,12 +29,12 @@ ENTITY {
         -- mining_particle = "oil-sand-ore-particle",
         mining_time = 1,
         results = {
-            {type = "item", name = "oil-sand", amount = 1}
+            {type = "item", name = "oil-sand", amount = 1},
         },
     },
     collision_box = {{-0.1, -0.1}, {0.1, 0.1}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
-    autoplace = resource_autoplace.resource_autoplace_settings {
+    autoplace = resource_autoplace.resource_autoplace_settings{
         name = "oil-sand",
         order = "b",
         base_density = 2.5,
@@ -42,7 +42,7 @@ ENTITY {
         base_spots_per_km2 = 1.5,
         random_spot_size_minimum = 4,
         random_spot_size_maximum = 8,
-        has_starting_area_placement = false
+        has_starting_area_placement = false,
     },
     stage_counts = {2000, 1600, 1400, 1200, 800, 400, 200, 10},
     stages = {
@@ -53,7 +53,7 @@ ENTITY {
             height = 128,
             frame_count = 8,
             variation_count = 8,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

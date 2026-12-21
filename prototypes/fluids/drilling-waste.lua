@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "drilling-waste",
     icon = "__pycoalprocessinggraphics__/graphics/icons/soil.png",
@@ -10,5 +10,5 @@ FLUID {
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
     order = "c",
-    hidden = true
+    hidden = true,
 }

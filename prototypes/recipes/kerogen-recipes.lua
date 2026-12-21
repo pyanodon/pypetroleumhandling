@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-extraction",
     enabled = true,
@@ -13,7 +13,7 @@ RECIPE {
     },
     main_product = "scrude",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
 --TODO:clean up these recipes as most of these direct production recipes need to go away
@@ -99,4 +99,5 @@ RECIPE {
     subgroup = "py-petroleum-handling-scrude-recipes",
     order = "a"
 }:add_unlock("scrude")
-]] --
+]]
+   --

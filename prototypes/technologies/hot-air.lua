@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "hot-air-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/hot-air-mk01.png",
@@ -10,12 +10,12 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 if mods["pyrawores"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "hot-air-mk02",
         icon = "__pypetroleumhandlinggraphics__/graphics/technology/hot-air-mk02.png",
@@ -29,11 +29,11 @@ if mods["pyrawores"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "hot-air-mk03",
         icon = "__pypetroleumhandlinggraphics__/graphics/technology/hot-air-mk03.png",
@@ -48,7 +48,7 @@ if mods["pyrawores"] then
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthracene-gasoline-hydrogenation",
     categories = {"upgrader"},
@@ -6,7 +6,7 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "anthracene-oil", amount = 50},
-        {type = "fluid", name = "hydrogen",       amount = 50}
+        {type = "fluid", name = "hydrogen",       amount = 50},
     },
     results = {
         {type = "fluid", name = "gasoline", amount = 25},
@@ -14,10 +14,10 @@ RECIPE {
     main_product = "gasoline",
     subgroup = "py-petroleum-handling-recipes",
     order = "a",
-    localised_name = {"recipe-name.anthracene-gasoline-hydrogenation"}
+    localised_name = {"recipe-name.anthracene-gasoline-hydrogenation"},
 }:add_unlock("heavy-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthracene-gasoline-cracking",
     categories = {"distilator"},
@@ -28,9 +28,9 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "gasoline", amount = 20},
-        {type = "item",  name = "coke",     amount = 5}
+        {type = "item",  name = "coke",     amount = 5},
     },
     main_product = "gasoline",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tar-processing")

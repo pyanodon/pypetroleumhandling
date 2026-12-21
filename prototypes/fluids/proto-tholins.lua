@@ -1,6 +1,6 @@
 --if mods['pyhightech'] then
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "proto-tholins",
     categories = {"tholin-atm"},
@@ -15,10 +15,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/proto-tholins.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-tholin-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tholin-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "proto-tholins",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/proto-tholins.png",
@@ -29,7 +29,7 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }
 
 --end

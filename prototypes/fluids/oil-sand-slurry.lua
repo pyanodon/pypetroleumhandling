@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-sand-slurry",
     categories = {"mixer"}, --pyro hydro
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "steam",            amount = 350},
         {type = "fluid", name = "water",            amount = 300},
-        {type = "item",  name = "crushed-oil-sand", amount = 2}
+        {type = "item",  name = "crushed-oil-sand", amount = 2},
     },
     results = {
-        {type = "fluid", name = "oil-sand-slurry", amount = 100}
+        {type = "fluid", name = "oil-sand-slurry", amount = 100},
     },
     main_product = "oil-sand-slurry",
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "oil-sand-slurry",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/oil-sand-slurry.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

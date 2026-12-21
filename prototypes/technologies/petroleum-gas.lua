@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "petroleum-gas-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/gas-processing-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "petroleum-gas-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/gas-processing-mk02.png",
@@ -29,10 +29,10 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
 --[[TECHNOLOGY {

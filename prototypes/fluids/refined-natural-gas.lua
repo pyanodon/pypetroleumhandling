@@ -17,9 +17,10 @@ RECIPE {
     subgroup = "py-petroleum-handling-fluids",
     order = "a"
 }:add_unlock("petroleum-gas-mk02")
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "raw-gas",
     categories = {"gas-refinery"},
@@ -31,14 +32,14 @@ RECIPE {
     results = {
         {type = "fluid", name = "refined-natural-gas", amount = 100},
         {type = "fluid", name = "btx",                 amount = 30},
-        {type = "fluid", name = "tailings",   amount = 50},
+        {type = "fluid", name = "tailings",            amount = 50},
     },
     main_product = "refined-natural-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "refined-natural-gas",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/refined-natural-gas.png",
@@ -49,5 +50,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-01",
     categories = {"guar"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "guar",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("guar")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-02",
     categories = {"guar"},
@@ -34,10 +34,10 @@ RECIPE {
     },
     main_product = "guar",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-03",
     categories = {"guar"},
@@ -55,10 +55,10 @@ RECIPE {
     },
     main_product = "guar",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-separation",
     categories = {"solid-separator"},
@@ -73,10 +73,10 @@ RECIPE {
     },
     main_product = "guar-seeds",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("guar")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-gum",
     categories = {"ball-mill"},

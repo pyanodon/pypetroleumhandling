@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-atm-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 20},
     },
     results = {
-        {type = "item", name = "tholin-atm-mk01", amount = 1}
-    }
+        {type = "item", name = "tholin-atm-mk01", amount = 1},
+    },
 }:add_unlock("tholin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-atm-mk02",
     energy_required = 2,
@@ -28,11 +28,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",    amount = 10},
     },
     results = {
-        {type = "item", name = "tholin-atm-mk02", amount = 1}
-    }
+        {type = "item", name = "tholin-atm-mk02", amount = 1},
+    },
 }:add_unlock("tholin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-atm-mk03",
     energy_required = 2,
@@ -46,11 +46,11 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 10},
     },
     results = {
-        {type = "item", name = "tholin-atm-mk03", amount = 1}
-    }
+        {type = "item", name = "tholin-atm-mk03", amount = 1},
+    },
 }:add_unlock("tholin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tholin-atm-mk04",
     energy_required = 2,
@@ -62,8 +62,8 @@ RECIPE {
         {type = "item", name = "electric-engine-unit",  amount = 5},
     },
     results = {
-        {type = "item", name = "tholin-atm-mk04", amount = 1}
-    }
+        {type = "item", name = "tholin-atm-mk04", amount = 1},
+    },
 }:add_unlock("tholin-mk04")
 
 for i = 1, 4 do
@@ -71,7 +71,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/tholin-atm-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -80,10 +80,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -120,7 +120,7 @@ for i = 1, 4 do
                         frame_count = 30,
                         run_mode = "forward-then-backward",
                         animation_speed = 0.35,
-                        shift = util.by_pixel(-37, -64)
+                        shift = util.by_pixel(-37, -64),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-atm-mk01/base-mk01-mask.png",
@@ -131,7 +131,7 @@ for i = 1, 4 do
                         run_mode = "forward-then-backward",
                         animation_speed = 0.35,
                         shift = util.by_pixel(-37, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-atm-mk01/baloon-mk01.png",
@@ -141,7 +141,7 @@ for i = 1, 4 do
                         frame_count = 30,
                         run_mode = "forward-then-backward",
                         animation_speed = 0.35,
-                        shift = util.by_pixel(-173, -360)
+                        shift = util.by_pixel(-173, -360),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-atm-mk01/baloon-mk01-mask.png",
@@ -152,7 +152,7 @@ for i = 1, 4 do
                         run_mode = "forward-then-backward",
                         animation_speed = 0.35,
                         shift = util.by_pixel(-173, -360),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-atm-mk01/helice-mk01.png",
@@ -161,7 +161,7 @@ for i = 1, 4 do
                         line_length = 6,
                         frame_count = 58,
                         animation_speed = 0.35,
-                        shift = util.by_pixel(21, -208)
+                        shift = util.by_pixel(21, -208),
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tholin-atm-mk01/helice-mk01-mask.png",
@@ -171,9 +171,9 @@ for i = 1, 4 do
                         frame_count = 58,
                         animation_speed = 0.35,
                         shift = util.by_pixel(21, -208),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -184,20 +184,20 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/tholin-atm.ogg", volume = 1.5},
             idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/tholin-atm.ogg", volume = 0.3},
-        }
+        },
     }
 end

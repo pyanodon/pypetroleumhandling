@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drilling-fluid-mk01",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/drilling-fluid-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drilling-fluid-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/drilling-fluid-mk02.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drilling-fluid-mk03",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/drilling-fluid-mk03.png",
@@ -51,11 +51,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drilling-fluid-mk04",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/drilling-fluid-mk04.png",
@@ -71,8 +71,8 @@ TECHNOLOGY {
             {"military-science-pack",   1},
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

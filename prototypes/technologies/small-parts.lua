@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "small-parts-mk02",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/advanced-small-parts.png",
@@ -12,12 +12,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "small-parts-mk03",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/special-small-parts.png",
@@ -32,6 +32,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

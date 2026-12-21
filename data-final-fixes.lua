@@ -2,6 +2,6 @@
 
 require "prototypes.updates.hot-air"
 
-py.allow_productivity {
-    "hotair-shaft-mk02"
+py.allow_productivity{
+    "hotair-shaft-mk02",
 }

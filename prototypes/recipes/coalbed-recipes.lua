@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "minor-extract-gas-from-coalbed-3",
     categories = {"coalbed"},
@@ -15,10 +15,10 @@ RECIPE {
     },
     main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-gas-from-coalbed-3",
     categories = {"coalbed"},
@@ -35,10 +35,10 @@ RECIPE {
     },
     main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-gas-from-coalbed-4",
     categories = {"coalbed"},
@@ -56,10 +56,10 @@ RECIPE {
     },
     main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-coalgas",
     categories = {"carbonfilter"},
@@ -74,10 +74,10 @@ RECIPE {
     },
     --main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("coalbed-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-syngas",
     categories = {"gas-refinery"},
@@ -93,10 +93,10 @@ RECIPE {
     },
     --main_product = "coalbed-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-co2",
     categories = {"gas-refinery"},
@@ -114,10 +114,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/carbon-dioxide.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-acidgas",
     categories = {"gas-refinery"},
@@ -135,10 +135,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/acidgas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coalbed-gas-to-refsyngas",
     categories = {"gas-refinery"},
@@ -156,10 +156,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/refsyngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "refined-natural-gas-to-refsyngas",
     categories = {"gas-refinery"},
@@ -177,10 +177,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/refsyngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-to-syngas",
     categories = {"gas-refinery"},
@@ -197,5 +197,5 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/syngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")

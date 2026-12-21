@@ -1,5 +1,5 @@
 if not mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "hot-air-1",
         categories = {"rhe"},
@@ -17,11 +17,11 @@ if not mods["pyrawores"] then
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
         icon_size = 64,
         subgroup = "py-petroleum-handling-hot-air",
-        order = "a1"
+        order = "a1",
     }:add_unlock("hot-air-mk01")
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hot-air",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
@@ -32,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

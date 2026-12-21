@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "hot-reaction-gas",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-reaction-gas.png",
@@ -9,7 +9,7 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }
 
 --[[
@@ -55,4 +55,5 @@ else
         order = "a"
     }:add_unlock("light-oil-mk02")
 end
-]] --
+]]
+   --

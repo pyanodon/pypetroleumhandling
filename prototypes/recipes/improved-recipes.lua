@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "transport-belt-2",
     categories = {"crafting"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "s"
+    order = "s",
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fast-transport-belt-2",
     categories = {"crafting"},
@@ -33,10 +33,10 @@ RECIPE {
     },
     main_product = "fast-transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "s"
-}:add_unlock("logistics-2"):add_ingredient {type = "item", name = "stainless-steel", amount = 20}
+    order = "s",
+}:add_unlock("logistics-2"):add_ingredient{type = "item", name = "stainless-steel", amount = 20}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "express-transport-belt-2",
     categories = {"advanced-crafting"},
@@ -53,10 +53,10 @@ RECIPE {
     },
     main_product = "express-transport-belt",
     subgroup = "py-petroleum-handling-recipes",
-    order = "s"
-}:add_unlock("logistics-3"):add_ingredient {type = "item", name = "super-steel", amount = 20}:add_ingredient {type = "item", name = "super-alloy", amount = 5}
+    order = "s",
+}:add_unlock("logistics-3"):add_ingredient{type = "item", name = "super-steel", amount = 20}:add_ingredient{type = "item", name = "super-alloy", amount = 5}
 
-local engine_unit_2 = RECIPE {
+local engine_unit_2 = RECIPE{
     type = "recipe",
     name = "engine-unit-2",
     categories = {"advanced-crafting"},
@@ -74,11 +74,11 @@ local engine_unit_2 = RECIPE {
     allow_productivity = true,
     main_product = "engine-unit",
     subgroup = "py-petroleum-handling-recipes",
-    order = "r"
+    order = "r",
 }:add_unlock("rubber")
 if mods.pyrawores then engine_unit_2:replace_ingredient("steel-plate", "duralumin") end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fast-inserter-2",
     categories = {"crafting-with-fluid"},
@@ -96,10 +96,10 @@ RECIPE {
         {type = "item", name = "fast-inserter", amount = 15},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "r"
+    order = "r",
 }:add_unlock("fast-inserter-2")
 
-local long_handed_inserter_2 = RECIPE {
+local long_handed_inserter_2 = RECIPE{
     type = "recipe",
     name = "long-handed-inserter-2",
     categories = {"crafting-with-fluid"},
@@ -117,11 +117,11 @@ local long_handed_inserter_2 = RECIPE {
         {type = "item", name = "long-handed-inserter", amount = 15},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "r"
+    order = "r",
 }:add_unlock("fast-inserter-2")
 if mods.pyrawores then long_handed_inserter_2:replace_ingredient("steel-plate", "duralumin") end
 
-local stack_inserter_2 = RECIPE {
+local stack_inserter_2 = RECIPE{
     type = "recipe",
     name = "bulk-inserter-2",
     categories = {"crafting-with-fluid"},
@@ -140,6 +140,6 @@ local stack_inserter_2 = RECIPE {
         {type = "item", name = "bulk-inserter", amount = 15},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "r"
+    order = "r",
 }:add_unlock("bulk-inserter-2")
 if mods.pyrawores then stack_inserter_2:replace_ingredient("steel-plate", "titanium-plate") end

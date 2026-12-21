@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "oil-distillation",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/oil-distillation.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

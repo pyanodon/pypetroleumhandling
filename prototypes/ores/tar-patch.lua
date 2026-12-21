@@ -7,8 +7,9 @@ data:extend{{
     richness = true,
     order = "c"
 }}
-]] --
-ENTITY {
+]]
+   --
+ENTITY{
     type = "resource",
     name = "tar-patch",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/ores/tar-patch.png",
@@ -31,8 +32,8 @@ ENTITY {
                 type = "fluid",
                 name = "tar",
                 amount = 100,
-            }
-        }
+            },
+        },
     },
     collision_box = {{-4.4, -4.4}, {4.4, 4.4}},
     selection_box = {{-4.4, -4.4}, {4.4, 4.4}},
@@ -60,9 +61,9 @@ ENTITY {
             width = 297,
             height = 297,
             frame_count = 1,
-            variation_count = 1
-        }
+            variation_count = 1,
+        },
     },
     map_color = {r = 0.1, g = 0.1, b = 0.1},
-    map_grid = false
+    map_grid = false,
 }

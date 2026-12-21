@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-sand-extractor-mk01",
     energy_required = 15,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",        amount = 10},
     },
     results = {
-        {type = "item", name = "oil-sand-extractor-mk01", amount = 1}
-    }
+        {type = "item", name = "oil-sand-extractor-mk01", amount = 1},
+    },
 }:add_unlock("oil-sands")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-sand-extractor-mk02",
     energy_required = 15,
@@ -30,11 +30,11 @@ RECIPE {
         {type = "item", name = "small-parts-02",          amount = 20},
     },
     results = {
-        {type = "item", name = "oil-sand-extractor-mk02", amount = 1}
-    }
+        {type = "item", name = "oil-sand-extractor-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-sand-extractor-mk03",
     energy_required = 15,
@@ -46,11 +46,11 @@ RECIPE {
         {type = "item", name = "small-parts-03",          amount = 30},
     },
     results = {
-        {type = "item", name = "oil-sand-extractor-mk03", amount = 1}
-    }
+        {type = "item", name = "oil-sand-extractor-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-sand-extractor-mk04",
     energy_required = 15,
@@ -61,8 +61,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",              amount = 20},
     },
     results = {
-        {type = "item", name = "oil-sand-extractor-mk04", amount = 1}
-    }
+        {type = "item", name = "oil-sand-extractor-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 for i = 1, 4 do
@@ -70,7 +70,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/oil-sand-extractor-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -79,10 +79,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -102,7 +102,7 @@ for i = 1, 4 do
         energy_source = {
             type = "electric",
             usage_priority = "secondary-input",
-            emissions_per_minute = {pollution = 50}
+            emissions_per_minute = {pollution = 50},
         },
         energy_usage = (300 + (200 * i)) .. "kW",
         resource_searching_radius = 6.49,
@@ -110,7 +110,7 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 12,
-            height = 12
+            height = 12,
         },
         circuit_connector = circuit_connector_definitions["oil-sand-extractor-mkxx"],
         circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -125,7 +125,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(-112, -10),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-a-mask.png",
@@ -136,7 +136,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(-112, -10),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-b.png",
@@ -146,7 +146,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(16, -10),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-b-mask.png",
@@ -157,7 +157,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(16, -10),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-c.png",
@@ -167,7 +167,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.2,
                         shift = util.by_pixel(128, -10),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/oil-sand-extractor-mk01-c-mask.png",
@@ -178,7 +178,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(128, -10),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/sh-a.png",
@@ -189,7 +189,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         draw_as_shadow = true,
                         shift = util.by_pixel(-112, -10),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/sh-b.png",
@@ -200,7 +200,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         draw_as_shadow = true,
                         shift = util.by_pixel(16, -10),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-sand-extractor-mk01/sh-c.png",
@@ -211,15 +211,15 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         draw_as_shadow = true,
                         shift = util.by_pixel(144, -10),
-                        allow_reducing_frames = true
-                    }
-                }
-            }
+                        allow_reducing_frames = true,
+                    },
+                },
+            },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pypetroleumhandlinggraphics__/sounds/oil-sand-extractor.ogg", volume = 1.0},
-            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/oil-sand-extractor.ogg", volume = 0.3}
-        }
+            idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/oil-sand-extractor.ogg", volume = 0.3},
+        },
     }
 end

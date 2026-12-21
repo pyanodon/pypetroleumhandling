@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "oil-sands",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/oil-sands.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 200,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "scrude",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/scrude.png",
@@ -30,11 +30,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             --{'logistic-science-pack', 1}
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "rubber",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/rubber.png",
@@ -47,11 +47,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "rubber-2",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/rubber.png",
@@ -65,11 +65,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "rubber-3",
     icon = "__pypetroleumhandlinggraphics__/graphics/technology/rubber.png",
@@ -84,8 +84,8 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
 local tech = table.deepcopy(data.raw.technology["fast-inserter"])

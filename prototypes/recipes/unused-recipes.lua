@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-to-oil",
     categories = {"upgrader"},
@@ -14,10 +14,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/crude-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("coal-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-to-scrude",
     categories = {"upgrader"},
@@ -34,10 +34,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/scrude.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-to-natural-gas",
     categories = {"distilator"},
@@ -54,10 +54,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/natural-gas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-to-light-oil",
     categories = {"distilator"},
@@ -68,17 +68,17 @@ RECIPE {
         {type = "fluid", name = "water",  amount = 200},
     },
     results = {
-        {type = "fluid", name = "light-oil",         amount = 100},
-        {type = "fluid", name = "tailings", amount = 100},
+        {type = "fluid", name = "light-oil", amount = 100},
+        {type = "fluid", name = "tailings",  amount = 100},
     },
     main_product = "light-oil",
     icon = "__base__/graphics/icons/fluid/light-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-to-crude-oil",
     categories = {"cracker"},
@@ -97,10 +97,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/crude-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-naphtha",
     categories = {"olefin"},
@@ -116,10 +116,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/naphtha.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-gasoline",
     categories = {"olefin"},
@@ -136,10 +136,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/gasoline.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("fuel-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-sulfur-scrude",
     categories = {"desulfurization"},
@@ -156,10 +156,10 @@ RECIPE {
     icon = "__base__/graphics/icons/sulfur.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("desulfurization")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-black",
     categories = {"reformer"},
@@ -176,10 +176,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/carbon-black.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-black-2",
     categories = {"reformer"},
@@ -196,10 +196,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/carbon-black.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-to-heavycoke",
     categories = {"hor"},
@@ -216,10 +216,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/heavy-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
-}:add_unlock("fuel-production"):add_ingredient {type = "fluid", name = "vacuum", amount = 70}
+    order = "a",
+}:add_unlock("fuel-production"):add_ingredient{type = "fluid", name = "vacuum", amount = 70}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-to-nafta",
     categories = {"distilator"},
@@ -237,10 +237,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/naphtha.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naphtha-to-syngas",
     categories = {"cracker"},
@@ -258,10 +258,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/syngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-oil-to-heavy-oil",
     categories = {"cracker"},
@@ -278,10 +278,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/heavy-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-oil-to-heavy-oil-2",
     categories = {"cracker"},
@@ -299,10 +299,10 @@ RECIPE {
     icon = "__base__/graphics/icons/fluid/heavy-oil.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-natural-gas",
     categories = {"fts-reactor"},
@@ -322,10 +322,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/natural-gas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-gasoline-2",
     categories = {"fts-reactor"},
@@ -345,10 +345,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/gasoline.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-oil-to-syngas",
     categories = {"fts-reactor"},
@@ -368,10 +368,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/syngas.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "processed-light-oil-to-olefins",
     categories = {"reformer"},
@@ -386,10 +386,10 @@ RECIPE {
     },
     --main_product = "styrene",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "processed-light-oil-to-light-oil",
     categories = {"reformer"},
@@ -404,10 +404,10 @@ RECIPE {
     },
     --main_product = "styrene",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-to-crude",
     categories = {"upgrader"},
@@ -422,11 +422,11 @@ RECIPE {
     },
     --main_product = "styrene",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02")
 
 if mods["pyhightech"] and mods["pyrawores"] and mods["pyfusionenergy"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "pure-natural-gas-to-methane",
         categories = {"gas-refinery"},
@@ -443,11 +443,11 @@ if mods["pyhightech"] and mods["pyrawores"] and mods["pyfusionenergy"] then
         },
         main_product = "methane",
         subgroup = "py-hightech-fluids",
-        order = "a"
+        order = "a",
     }:add_unlock("petroleum-gas-mk03")
 else
     if mods["pyhightech"] then
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = "pure-natural-gas-to-methane-2",
             categories = {"gas-refinery"},
@@ -464,10 +464,10 @@ else
             },
             main_product = "methane",
             subgroup = "py-hightech-fluids",
-            order = "a"
+            order = "a",
         }:add_unlock("petroleum-gas-mk03")
     else
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = "pure-natural-gas-to-petgas",
             categories = {"gas-refinery"},
@@ -484,12 +484,12 @@ else
             },
             main_product = "petroleum-gas",
             subgroup = "py-petroleum-handling-fluids",
-            order = "a"
+            order = "a",
         }:add_unlock("petroleum-gas-mk03")
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "residual-gas-to-gasoline",
     categories = {"distilator"},
@@ -504,10 +504,10 @@ RECIPE {
     },
     main_product = "gasoline",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "residual-gas-to-syngas",
     categories = {"distilator"},
@@ -522,10 +522,10 @@ RECIPE {
     },
     main_product = "syngas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "residual-gas-to-olefins",
     categories = {"distilator"},
@@ -540,10 +540,10 @@ RECIPE {
     },
     main_product = "olefin",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics-2-petgas",
     categories = {"lor"},
@@ -559,7 +559,7 @@ RECIPE {
     },
     main_product = "petroleum-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
 -- >>>>>COKE BIG CHAIN<<<<< --
@@ -625,7 +625,8 @@ RECIPE {
     subgroup = "py-petroleum-handling-fluids",
     order = "a"
 }:add_unlock("oil-distillation")
-]] --
+]]
+   --
 
 -- HIGH DISTILLATE --
 
@@ -635,7 +636,7 @@ RECIPE {
 
 -- RESIDUAL OIL --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-1",
     enabled = false,
@@ -651,10 +652,10 @@ RECIPE {
     },
     main_product = "kerogen",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-2",
     categories = {"kerogen"},
@@ -671,10 +672,10 @@ RECIPE {
     },
     main_product = "kerogen",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen"):replace_ingredient("pipe", "niobium-pipe")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-extraction",
     categories = {"hpf"},
@@ -689,10 +690,10 @@ RECIPE {
     },
     main_product = "scrude",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-extraction-2",
     categories = {"distilator"},
@@ -708,10 +709,10 @@ RECIPE {
     },
     main_product = "gasoline",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-extraction-3",
     categories = {"distilator"},
@@ -727,10 +728,10 @@ RECIPE {
     },
     main_product = "crude-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerogen-separation",
     categories = {"gas-separator"},
@@ -746,11 +747,11 @@ RECIPE {
     },
     main_product = "natural-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
 if mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lubricant-breakdown-olefin",
         categories = {"cracker"},
@@ -768,10 +769,10 @@ if mods["pyrawores"] then
         },
         main_product = "olefin",
         subgroup = "py-petroleum-handling-scrude-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("light-oil-mk02")
 else
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lubricant-breakdown-olefin-2",
         categories = {"cracker"},
@@ -788,14 +789,14 @@ else
         },
         main_product = "olefin",
         subgroup = "py-petroleum-handling-scrude-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("light-oil-mk02")
 end
 
 
 
 if mods["pyrawores"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lubricant-breakdown-bitumen",
         categories = {"hor"},
@@ -812,10 +813,10 @@ if mods["pyrawores"] then
         },
         main_product = "bitumen",
         subgroup = "py-petroleum-handling-scrude-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("lubricant")
 else
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lubricant-breakdown-bitumen",
         categories = {"hor"},
@@ -830,11 +831,11 @@ else
         },
         main_product = "bitumen",
         subgroup = "py-petroleum-handling-scrude-recipes",
-        order = "a"
+        order = "a",
     }:add_unlock("lubricant")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-to-petgas",
     categories = {"carbonfilter"},
@@ -848,10 +849,10 @@ RECIPE {
         {type = "fluid", name = "petroleum-gas", amount = 400},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-medium-distillate",
     categories = {"cracker"},
@@ -866,10 +867,10 @@ RECIPE {
         {type = "fluid", name = "medium-distillate", amount = 100},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("heavy-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "medium-distillate-to-high-distillate",
     categories = {"cracker"},
@@ -884,11 +885,11 @@ RECIPE {
         {type = "fluid", name = "high-distillate", amount = 100},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("light-oil-mk02"):replace_ingredient("chromium", "sncr-alloy")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-condensates",
     categories = {"gas-refinery"},
@@ -898,16 +899,16 @@ RECIPE {
         {type = "fluid", name = "condensates", amount = 100},
     },
     results = {
-        {type = "fluid", name = "liquid-petgas",     amount = 100},
-        {type = "fluid", name = "btx",               amount = 30},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "liquid-petgas", amount = 100},
+        {type = "fluid", name = "btx",           amount = 30},
+        {type = "fluid", name = "tailings",      amount = 50},
     },
     main_product = "liquid-petgas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "syngas-to-h2",
     categories = {"gas-refinery"},
@@ -925,10 +926,10 @@ RECIPE {
     },
     main_product = "hydrogen",
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("kerogen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-scrude",
     categories = {"hor"},
@@ -945,10 +946,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/scrude.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-aromatics",
     categories = {"cracker"},
@@ -966,10 +967,10 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/aromatics.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "btx-to-styrene",
     categories = {"cracker"},
@@ -988,10 +989,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/styrene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol",
     categories = {"methanol"},
@@ -1006,10 +1007,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 150},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("methanol-processing-1"):replace_ingredient("nichrome", "sncr-alloy")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-to-methanol4",
     categories = {"methanol"},
@@ -1024,10 +1025,10 @@ RECIPE {
         {type = "fluid", name = "methanol", amount = 300},
     },
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
-}:add_unlock("methanol-processing-1"):add_ingredient {type = "item", name = "ticl4", amount = 2}
+    order = "a",
+}:add_unlock("methanol-processing-1"):add_ingredient{type = "item", name = "ticl4", amount = 2}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "condensates",
     categories = {"compressor"},
@@ -1045,10 +1046,10 @@ RECIPE {
     },
     main_product = "condensates",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-to-scrude",
     categories = {"hor"},
@@ -1065,10 +1066,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/scrude.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 } --:add_unlock("scrude")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nafta-to-aromatics",
     categories = {"reformer"},
@@ -1085,5 +1086,5 @@ RECIPE {
     icon = "__pycoalprocessinggraphics__/graphics/icons/aromatics.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")

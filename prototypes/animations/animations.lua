@@ -6,5 +6,5 @@ data:extend
         type = "animation",
         name = "reverse-rocket",
 
-    }
+    },
 }

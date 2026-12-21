@@ -1,94 +1,94 @@
-data:extend {
+data:extend{
     {
         type = "resource-category",
-        name = "oil-sand"
-    },
-    {
-        type = "resource-category",
-        name = "oil-derrick"
+        name = "oil-sand",
     },
     {
         type = "resource-category",
-        name = "tar-patch"
+        name = "oil-derrick",
     },
     {
         type = "resource-category",
-        name = "sulfur-patch"
+        name = "tar-patch",
     },
     {
         type = "resource-category",
-        name = "bitumen-seep"
+        name = "sulfur-patch",
     },
     {
         type = "resource-category",
-        name = "natural-gas"
+        name = "bitumen-seep",
+    },
+    {
+        type = "resource-category",
+        name = "natural-gas",
     },
     {
         type = "recipe-category",
-        name = "hor"
+        name = "hor",
     },
     {
         type = "recipe-category",
-        name = "upgrader"
+        name = "upgrader",
     },
     {
         type = "recipe-category",
-        name = "cracker"
+        name = "cracker",
     },
     {
         type = "recipe-category",
-        name = "reformer"
+        name = "reformer",
     },
     {
         type = "recipe-category",
-        name = "rhe"
+        name = "rhe",
     },
     {
         type = "recipe-category",
-        name = "tholin-atm"
+        name = "tholin-atm",
     },
     {
         type = "recipe-category",
-        name = "pumpjack"
+        name = "pumpjack",
     },
     {
         type = "recipe-category",
-        name = "tholin-plant"
+        name = "tholin-plant",
     },
     {
         type = "recipe-category",
-        name = "lor"
+        name = "lor",
     },
     {
         type = "recipe-category",
-        name = "coalbed"
+        name = "coalbed",
     },
     {
         type = "recipe-category",
-        name = "gas-refinery"
+        name = "gas-refinery",
     },
     {
         type = "recipe-category",
-        name = "guar"
+        name = "guar",
     },
     {
         type = "recipe-category",
-        name = "fracking"
+        name = "fracking",
     },
     {
         type = "recipe-category",
-        name = "kerogen"
+        name = "kerogen",
     },
     {
         type = "recipe-category",
-        name = "converter-valve"
+        name = "converter-valve",
     },
     {
         type = "recipe-category",
-        name = "space-crafting"
+        name = "space-crafting",
     },
     {
         type = "recipe-category",
-        name = "drilling-fluid"
+        name = "drilling-fluid",
     },
 }

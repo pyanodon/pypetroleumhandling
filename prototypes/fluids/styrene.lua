@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "styrene",
     categories = {"upgrader"},
@@ -17,10 +17,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/styrene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber-3")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "styrene",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/styrene.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

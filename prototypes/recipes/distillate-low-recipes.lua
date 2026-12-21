@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-heavy-oil",
     categories = {"compressor"},
@@ -7,19 +7,19 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "low-distillate", amount = 100},
         {type = "fluid", name = "water",          amount = 600},
-        {type = "fluid", name = "gasoline",       amount = 5}
+        {type = "fluid", name = "gasoline",       amount = 5},
     },
     results = {
         {type = "fluid", name = "heavy-oil",    amount = 200},
         {type = "fluid", name = "residual-oil", amount = 50},
-        {type = "fluid", name = "steam",        amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600}
+        {type = "fluid", name = "steam",        amount = 600, temperature = 150, ignored_by_productivity = 600, ignored_by_stats = 600},
     },
     main_product = "heavy-oil",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-coal-gas",
     categories = {"hor"},
@@ -34,10 +34,10 @@ RECIPE {
     },
     main_product = "coal-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-btx",
     categories = {"hor"},
@@ -52,10 +52,10 @@ RECIPE {
     },
     main_product = "btx",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-distillate-to-lubricant",
     categories = {"hor"},

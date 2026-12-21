@@ -31,7 +31,7 @@ local function pipe_picture()
             height = 128,
             scale = 0.5,
             shift = {-1, 0},
-        }
+        },
     }
 end
 
@@ -39,7 +39,7 @@ local function pipe_cover()
     return table.deepcopy(data.raw["pipe-to-ground"]["niobium-pipe-to-ground"].fluid_box.pipe_covers)
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-extractor-mk01",
     energy_required = 5,
@@ -53,11 +53,11 @@ RECIPE {
         {type = "item", name = "pipe",                   amount = 20},
     },
     results = {
-        {type = "item", name = "tar-extractor-mk01", amount = 1}
-    }
+        {type = "item", name = "tar-extractor-mk01", amount = 1},
+    },
 }:add_unlock("drilling-fluid-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-extractor-mk02",
     energy_required = 5,
@@ -70,11 +70,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",      amount = 10},
     },
     results = {
-        {type = "item", name = "tar-extractor-mk02", amount = 1}
-    }
+        {type = "item", name = "tar-extractor-mk02", amount = 1},
+    },
 }:add_unlock("oil-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-extractor-mk03",
     energy_required = 5,
@@ -88,11 +88,11 @@ RECIPE {
         {type = "item", name = "concrete",             amount = 50},
     },
     results = {
-        {type = "item", name = "tar-extractor-mk03", amount = 1}
-    }
+        {type = "item", name = "tar-extractor-mk03", amount = 1},
+    },
 }:add_unlock("oil-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-extractor-mk04",
     energy_required = 5,
@@ -105,8 +105,8 @@ RECIPE {
         {type = "item", name = "small-parts-03",        amount = 40},
     },
     results = {
-        {type = "item", name = "tar-extractor-mk04", amount = 1}
-    }
+        {type = "item", name = "tar-extractor-mk04", amount = 1},
+    },
 }:add_unlock("oil-machines-mk04")
 
 for i = 1, 4 do
@@ -114,7 +114,7 @@ for i = 1, 4 do
     local icon = "__pypetroleumhandlinggraphics__/graphics/icons/tar-extractor-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -123,10 +123,10 @@ for i = 1, 4 do
         subgroup = "py-petroleum-handling-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -147,7 +147,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 20 * i
+                pollution = 20 * i,
             },
         },
         output_fluid_box = {
@@ -166,7 +166,7 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 12,
-            height = 12
+            height = 12,
         },
         circuit_connector = circuit_connector_definitions["tar-extractor-mkxx"],
         circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -182,7 +182,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(-80, -20),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-a-mask.png",
@@ -193,7 +193,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(-80, -20),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-b.png",
@@ -203,7 +203,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(48, -20),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-b-mask.png",
@@ -214,7 +214,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(48, -20),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-c.png",
@@ -224,7 +224,7 @@ for i = 1, 4 do
                         frame_count = 96,
                         animation_speed = 0.2,
                         shift = util.by_pixel(132, -20),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pypetroleumhandlinggraphics__/graphics/entity/tar-extractor-mk01/mk01-c-mask.png",
@@ -235,7 +235,7 @@ for i = 1, 4 do
                         animation_speed = 0.2,
                         shift = util.by_pixel(132, -20),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                 },
             },
@@ -247,7 +247,7 @@ for i = 1, 4 do
         },
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name .. "-base",
         icon = icon,
@@ -277,33 +277,33 @@ for i = 1, 4 do
                 pipe_picture = pipe_picture(),
                 pipe_covers = pipe_cover(),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3, -4}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {3, -4}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = pipe_picture(),
                 pipe_covers = pipe_cover(),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4, 3}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {4, 3}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_picture = pipe_picture(),
                 pipe_covers = pipe_cover(),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-3, 4}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-3, 4}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = pipe_picture(),
                 pipe_covers = pipe_cover(),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-4, -3}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-4, -3}, direction = defines.direction.west}},
             },
         },
         selectable_in_game = false,
         localised_name = {"entity-name." .. name},
-        localised_description = {"entity-description." .. name}
+        localised_description = {"entity-description." .. name},
     }
 end
 
@@ -317,22 +317,22 @@ local oil_explosion = {
             height = 416,
             shift = {
                 0,
-                -1.5
+                -1.5,
             },
             stripes = {
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-explosion/oil-explosion-1.png",
                     height_in_frames = 3,
-                    width_in_frames = 6
+                    width_in_frames = 6,
                 },
                 {
                     filename = "__pypetroleumhandlinggraphics__/graphics/entity/oil-explosion/oil-explosion-2.png",
                     height_in_frames = 3,
-                    width_in_frames = 6
-                }
+                    width_in_frames = 6,
+                },
             },
-            width = 324
-        }
+            width = 324,
+        },
     },
     created_effect = {
         action_delivery = {
@@ -344,18 +344,18 @@ local oil_explosion = {
                     offset_deviation = {
                         {
                             -0.8984,
-                            -0.5
+                            -0.5,
                         },
                         {
                             0.8984,
-                            0.5
-                        }
+                            0.5,
+                        },
                     },
                     particle_name = "explosion-stone-particle-medium",
                     repeat_count = 20,
                     speed_from_center = 0.1,
                     speed_from_center_deviation = 0.15,
-                    type = "create-particle"
+                    type = "create-particle",
                 },
                 {
                     initial_height = 1,
@@ -365,18 +365,18 @@ local oil_explosion = {
                     offset_deviation = {
                         {
                             -0.8984,
-                            -0.5
+                            -0.5,
                         },
                         {
                             0.8984,
-                            0.5
-                        }
+                            0.5,
+                        },
                     },
                     particle_name = "explosion-stone-particle-small",
                     repeat_count = 25,
                     speed_from_center = 0.05,
                     speed_from_center_deviation = 0.05,
-                    type = "create-particle"
+                    type = "create-particle",
                 },
                 {
                     initial_height = 1,
@@ -386,23 +386,23 @@ local oil_explosion = {
                     offset_deviation = {
                         {
                             -0.8984,
-                            -0.5
+                            -0.5,
                         },
                         {
                             0.8984,
-                            0.5
-                        }
+                            0.5,
+                        },
                     },
                     particle_name = "explosion-stone-particle-tiny",
                     repeat_count = 50,
                     speed_from_center = 0.05,
                     speed_from_center_deviation = 0.05,
-                    type = "create-particle"
-                }
+                    type = "create-particle",
+                },
             },
-            type = "instant"
+            type = "instant",
         },
-        type = "direct"
+        type = "direct",
     },
     name = "oil-explosion",
     icons = {
@@ -413,32 +413,32 @@ local oil_explosion = {
     sound = {
         aggregation = {
             max_count = 1,
-            remove = true
+            remove = true,
         },
         audible_distance_modifier = 95000,
         game_controller_vibration_data = {
             duration = 160,
             low_frequency_vibration_intensity = 0.9,
-            play_for = "everything"
+            play_for = "everything",
         },
         switch_vibration_data = {
             filename = "__base__/sound/fight/large-explosion.bnvib",
             gain = 0.6,
-            play_for = "everything"
+            play_for = "everything",
         },
         variations = {
             {
                 filename = "__base__/sound/fight/large-explosion-1.ogg",
-                volume = 0.8
+                volume = 0.8,
             },
             {
                 filename = "__base__/sound/fight/large-explosion-2.ogg",
-                volume = 0.8
-            }
-        }
+                volume = 0.8,
+            },
+        },
     },
     subgroup = "explosions",
-    type = "explosion"
+    type = "explosion",
 }
 
-data:extend {oil_explosion}
+data:extend{oil_explosion}

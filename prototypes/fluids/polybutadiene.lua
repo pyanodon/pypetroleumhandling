@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polybutadiene",
     categories = {"cracker"},
@@ -17,10 +17,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/polybutadiene.png",
     icon_size = 32,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("rubber")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "polybutadiene",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/polybutadiene.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

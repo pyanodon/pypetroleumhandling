@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "pitch",
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/pitch.png",
@@ -9,5 +9,5 @@ FLUID {
     base_color = {r = 0, g = 0, b = 0},
     flow_color = {r = 1, g = 1, b = 1},
     subgroup = "py-petroleum-handling-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,8 +1,8 @@
 --add kerogen to stone patches
 if data.raw.resource.stone then
-    data.raw.resource["stone"].minable--[[@cast -?]].results = {
+    data.raw.resource["stone"].minable --[[@cast -?]].results = {
         {type = "item", name = "stone",   amount = 1},
-        {type = "item", name = "kerogen", amount = 1}
+        {type = "item", name = "kerogen", amount = 1},
     }
 end
 
@@ -32,7 +32,7 @@ local remove_old_oil_stuff = {
     ["advanced-oil-processing"] = true,
     ["heavy-oil-cracking"] = true,
     ["light-oil-cracking"] = true,
-    ["coal-liquefaction"] = true
+    ["coal-liquefaction"] = true,
 }
 
 local vanilla_techs_to_delete_recipes_from = {
@@ -44,7 +44,7 @@ local vanilla_techs_to_delete_recipes_from = {
 for _, tech_name in pairs(vanilla_techs_to_delete_recipes_from) do
     local tech = data.raw.technology[tech_name]
     local recipes_to_keep = {}
-    for _, recipe in pairs(tech.effects--[[@cast -?]]) do
+    for _, recipe in pairs(tech.effects --[[@cast -?]]) do
         if recipe.type == "unlock-recipe" then
             if remove_old_oil_stuff[recipe.recipe] then
                 recipe.hidden = true

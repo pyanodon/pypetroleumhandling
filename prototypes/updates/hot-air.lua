@@ -2,19 +2,19 @@ local hotair = {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/hot-air.png",
     icon_size = 64,
     shift = {7.5, -7.5},
-    scale = 0.25
+    scale = 0.25,
 }
 
 --hot air blacklist
 --comment out/delete recipes that are ok for hot air increase
 --anything left active in list will be ingored when adding hot air to advanced furnace recipes
-local hab = table.invert {
+local hab = table.invert{
     "chromium-rejects",
     "chromium-01",
     "copper-plate-4",
     "empty-comb-2",
     "py-steel",
-    "small-lamp-casting"
+    "small-lamp-casting",
 }
 
 --add 50 hot-air ingredient, output +25%
@@ -59,7 +59,7 @@ local function hotairrecipes(extra_recipes)
             else
                 table.insert(
                     recipe.ingredients,
-                    {type = "fluid", name = "hot-air", amount = 50, fluidbox_index = index}  --TODO: Compare to 2.0
+                    {type = "fluid", name = "hot-air", amount = 50, fluidbox_index = index} --TODO: Compare to 2.0
                 )
             end
         end
@@ -106,7 +106,7 @@ local function hotairrecipes(extra_recipes)
         --log(serpent.block(recipe))
         local hname = "hotair-" .. recipe.name
         if recipe.results then
-            local harecipe = RECIPE {
+            local harecipe = RECIPE{
                 type = "recipe",
                 name = hname,
                 categories = recipe.categories,
@@ -127,7 +127,7 @@ local function hotairrecipes(extra_recipes)
             --
             if recipe.enabled == false then
                 if unlock ~= nil then
-                    table.insert(data.raw.technology[unlock].effects--[[@cast -?]], {type = "unlock-recipe", recipe = hname})
+                    table.insert(data.raw.technology[unlock].effects --[[@cast -?]], {type = "unlock-recipe", recipe = hname})
                 end
             else
                 data.raw.recipe[hname].enabled = true
@@ -154,7 +154,7 @@ local extra_hot_air_recipes = {
     "crco-alloy",
     "super-alloy",
     --pyal petri dishes
-    "empty-petri-dish"
+    "empty-petri-dish",
 }
 
 --add hot air

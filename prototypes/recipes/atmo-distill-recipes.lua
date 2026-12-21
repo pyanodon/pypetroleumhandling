@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "natural-gas-refining",
     categories = {"compressor"},
@@ -15,10 +15,10 @@ RECIPE {
     },
     main_product = "natural-gas",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrude-refining",
     categories = {"reformer"},
@@ -37,7 +37,7 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/scrude.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("scrude")
 
 --[[
@@ -65,9 +65,10 @@ RECIPE {
     order = "a"
 }:add_unlock("scrude")
 --total:500 fluid
-]] --
+]]
+   --
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-refining",
     categories = {"distilator"},
@@ -86,11 +87,11 @@ RECIPE {
     },
     main_product = "medium-distillate",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("petroleum-gas-mk01")
 --total:550 fluid
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-refining",
     categories = {"distilator"},
@@ -109,6 +110,6 @@ RECIPE {
     },
     main_product = "residual-mixture",
     subgroup = "py-petroleum-handling-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("oil-sands")
 --total:475 fluid

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-refining",
     categories = {"tar"},
@@ -25,10 +25,10 @@ RECIPE {
     icon = "__pypetroleumhandlinggraphics__/graphics/icons/tar-refining.png",
     icon_size = 64,
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tar-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-refining-tops",
     categories = {"tar"},
@@ -52,10 +52,10 @@ RECIPE {
     },
     main_product = "naphthalene-oil",
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tar-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pitch-refining",
     categories = {"distilator"},
@@ -74,5 +74,5 @@ RECIPE {
     },
     main_product = "coke",
     subgroup = "py-petroleum-handling-scrude-recipes",
-    order = "a"
+    order = "a",
 }:add_unlock("tar-processing")
